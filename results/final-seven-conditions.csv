@@ -1,0 +1,8 @@
+condition,builder,answerer,n,BigToM,Hi-ToM,MMToM-QA,MuMA-ToM,content_macro,strict_macro,format_macro,student_calls,no_student_call_questions,output_limit_hits
+student_direct,none,Qwen3.5-2B,3705,0.6693,0.4553,0.4035,0.3415,0.467398,0.467398,1.0,3705,0,0
+qwen_direct,none,Qwen3.5-9B-AWQ,3705,0.7667,0.4307,0.5351,0.7006,0.60826,0.557529,0.855921,3705,0,217
+qwen27_direct,none,qwen3.5-27b (API),3705,0.9158,0.6825,0.5351,0.607,0.685088,0.684649,0.978728,3705,0,97
+deepseek_direct,none,deepseek-flash (API),3705,0.8368,0.7623,0.4579,0.7006,0.689401,0.640863,0.932602,3705,0,0
+qwen_scaffold,qwen9b,Qwen3.5-2B,3705,0.8158,0.3044,0.4123,0.4164,0.487208,0.487208,0.997588,3705,0,828
+qwen27_scaffold,qwen27,Qwen3.5-2B,3705,0.6605,0.4553,0.5368,0.4129,0.516374,0.516155,0.981579,3475,230,84
+deepseek_scaffold,deepseek,Qwen3.5-2B,3705,0.8737,0.8456,0.8912,0.8409,0.862865,0.862865,1.0,228,3477,0

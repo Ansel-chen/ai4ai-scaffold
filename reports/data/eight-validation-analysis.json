@@ -1,0 +1,2367 @@
+{
+  "at": "2026-11-02T12:31:08.652091+00:00",
+  "status": "completed_with_failed_conditions",
+  "parents": [
+    {
+      "run": "private://New-AI4AI/runs/paired-validation-six-20261102-01",
+      "status": "incomplete",
+      "manifest_sha256": "8fbf34e673158e7ee5e3f8111698e20a524929e9b9a044c704ad30163ad682ba"
+    },
+    {
+      "run": "private://New-AI4AI/runs/paired-validation-qwen27-20261102-01",
+      "status": "completed",
+      "manifest_sha256": "d1a6910be838fd87a855ccf99737cdd7144af9388d93f4f3b979785a1155fa14"
+    }
+  ],
+  "conditions": {
+    "student_direct": {
+      "status": "completed",
+      "summary": {
+        "protocol": {
+          "version": "local-tom-v5-budget4096",
+          "temperature": 0.0,
+          "max_tokens": 4096,
+          "thinking": false,
+          "messages": "user-only",
+          "answer_source": "scaffold_or_student"
+        },
+        "datasets": {
+          "BigToM": {
+            "strict": 0.5666666666666667,
+            "content": 0.5666666666666667,
+            "format": 1.0,
+            "raw_strict": 0.5666666666666667,
+            "raw_content": 0.5666666666666667,
+            "raw_format": 1.0,
+            "n": 60,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "student_call_errors": 0,
+              "student_invalid_request_errors": 0,
+              "student_api_observed_calls": 60,
+              "student_output_limit_hits": 0,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_student_unparsed_items": 0,
+              "exception_types": []
+            },
+            "raw_n": 60,
+            "no_student_call_n": 0,
+            "no_student_call_fraction": 0.0,
+            "gold_labels": {
+              "A": 33,
+              "B": 27
+            },
+            "predicted_labels": {
+              "A": 33,
+              "B": 27
+            }
+          },
+          "Hi-ToM": {
+            "strict": 0.35,
+            "content": 0.35,
+            "format": 1.0,
+            "raw_strict": 0.35,
+            "raw_content": 0.35,
+            "raw_format": 1.0,
+            "n": 60,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "student_call_errors": 0,
+              "student_invalid_request_errors": 0,
+              "student_api_observed_calls": 60,
+              "student_output_limit_hits": 0,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_student_unparsed_items": 0,
+              "exception_types": []
+            },
+            "raw_n": 60,
+            "no_student_call_n": 0,
+            "no_student_call_fraction": 0.0,
+            "gold_labels": {
+              "A": 9,
+              "B": 7,
+              "C": 4,
+              "D": 4,
+              "E": 1,
+              "F": 4,
+              "G": 6,
+              "H": 1,
+              "I": 1,
+              "K": 3,
+              "L": 14,
+              "M": 1,
+              "N": 2,
+              "O": 3
+            },
+            "predicted_labels": {
+              "A": 8,
+              "B": 7,
+              "C": 4,
+              "D": 5,
+              "E": 2,
+              "F": 6,
+              "G": 3,
+              "H": 2,
+              "K": 6,
+              "L": 7,
+              "M": 2,
+              "N": 3,
+              "O": 5
+            }
+          },
+          "MMToM-QA": {
+            "strict": 0.3333333333333333,
+            "content": 0.3333333333333333,
+            "format": 1.0,
+            "raw_strict": 0.3333333333333333,
+            "raw_content": 0.3333333333333333,
+            "raw_format": 1.0,
+            "n": 30,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "student_call_errors": 0,
+              "student_invalid_request_errors": 0,
+              "student_api_observed_calls": 30,
+              "student_output_limit_hits": 0,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_student_unparsed_items": 0,
+              "exception_types": []
+            },
+            "raw_n": 30,
+            "no_student_call_n": 0,
+            "no_student_call_fraction": 0.0,
+            "gold_labels": {
+              "A": 13,
+              "B": 17
+            },
+            "predicted_labels": {
+              "A": 17,
+              "B": 13
+            }
+          },
+          "MuMA-ToM": {
+            "strict": 0.35555555555555557,
+            "content": 0.35555555555555557,
+            "format": 1.0,
+            "raw_strict": 0.35555555555555557,
+            "raw_content": 0.35555555555555557,
+            "raw_format": 1.0,
+            "n": 45,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "student_call_errors": 0,
+              "student_invalid_request_errors": 0,
+              "student_api_observed_calls": 45,
+              "student_output_limit_hits": 0,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_student_unparsed_items": 0,
+              "exception_types": []
+            },
+            "raw_n": 45,
+            "no_student_call_n": 0,
+            "no_student_call_fraction": 0.0,
+            "gold_labels": {
+              "A": 15,
+              "B": 15,
+              "C": 15
+            },
+            "predicted_labels": {
+              "A": 6,
+              "B": 23,
+              "C": 16
+            }
+          }
+        },
+        "n": 195,
+        "macro": {
+          "strict": 0.4013888888888889,
+          "content": 0.4013888888888889,
+          "format": 1.0,
+          "raw_strict": 0.4013888888888889,
+          "raw_content": 0.4013888888888889,
+          "raw_format": 1.0
+        },
+        "diagnostics": {
+          "scaffold_exception_items": 0,
+          "student_call_errors": 0,
+          "student_invalid_request_errors": 0,
+          "student_api_observed_calls": 195,
+          "student_output_limit_hits": 0,
+          "api_metadata_incomplete_calls": 0,
+          "unexpected_reasoning_calls": 0,
+          "last_student_unparsed_items": 0,
+          "exception_types": []
+        },
+        "execution_errors": 0,
+        "raw_n": 195,
+        "no_student_call_n": 0,
+        "no_student_call_fraction": 0.0,
+        "student_calls": 195
+      },
+      "records": "private://New-AI4AI/runs/paired-validation-six-20261102-01-self/checkpoints/round_000",
+      "predictions_sha256": "289b900a40d2c4cac9ec052fa462bc9ef3e489648bdbc434c0e5841ed7b91ea9",
+      "actual_calls": 195,
+      "no_calls": 0,
+      "output_caps": 0,
+      "source": "private://New-AI4AI/runs/paired-validation-six-20261102-01-self/checkpoints/round_000"
+    },
+    "qwen_direct": {
+      "status": "completed",
+      "summary": {
+        "protocol": {
+          "version": "local-tom-v5-budget4096",
+          "temperature": 0.0,
+          "max_tokens": 4096,
+          "thinking": false,
+          "messages": "user-only",
+          "answer_source": "model_direct",
+          "role": "teacher"
+        },
+        "datasets": {
+          "BigToM": {
+            "strict": 0.5833333333333334,
+            "content": 0.6833333333333333,
+            "format": 0.7666666666666667,
+            "raw_strict": 0.5833333333333334,
+            "raw_content": 0.6833333333333333,
+            "raw_format": 0.7666666666666667,
+            "n": 60,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "model_call_errors": 0,
+              "model_invalid_request_errors": 0,
+              "model_api_observed_calls": 60,
+              "model_output_limit_hits": 0,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_model_unparsed_items": 0,
+              "exception_types": []
+            },
+            "raw_n": 60,
+            "gold_labels": {
+              "A": 33,
+              "B": 27
+            },
+            "predicted_labels": {
+              "unparsed": 14,
+              "A": 34,
+              "B": 12
+            }
+          },
+          "Hi-ToM": {
+            "strict": 0.26666666666666666,
+            "content": 0.2833333333333333,
+            "format": 0.7333333333333333,
+            "raw_strict": 0.26666666666666666,
+            "raw_content": 0.2833333333333333,
+            "raw_format": 0.7333333333333333,
+            "n": 60,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "model_call_errors": 0,
+              "model_invalid_request_errors": 0,
+              "model_api_observed_calls": 60,
+              "model_output_limit_hits": 14,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_model_unparsed_items": 13,
+              "exception_types": []
+            },
+            "raw_n": 60,
+            "gold_labels": {
+              "A": 9,
+              "B": 7,
+              "C": 4,
+              "D": 4,
+              "E": 1,
+              "F": 4,
+              "G": 6,
+              "H": 1,
+              "I": 1,
+              "K": 3,
+              "L": 14,
+              "M": 1,
+              "N": 2,
+              "O": 3
+            },
+            "predicted_labels": {
+              "unparsed": 16,
+              "A": 3,
+              "B": 4,
+              "C": 5,
+              "D": 5,
+              "E": 1,
+              "F": 2,
+              "G": 2,
+              "H": 2,
+              "I": 2,
+              "K": 3,
+              "L": 6,
+              "M": 3,
+              "N": 2,
+              "O": 4
+            }
+          },
+          "MMToM-QA": {
+            "strict": 0.6,
+            "content": 0.6333333333333333,
+            "format": 0.9666666666666667,
+            "raw_strict": 0.6,
+            "raw_content": 0.6333333333333333,
+            "raw_format": 0.9666666666666667,
+            "n": 30,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "model_call_errors": 0,
+              "model_invalid_request_errors": 0,
+              "model_api_observed_calls": 30,
+              "model_output_limit_hits": 0,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_model_unparsed_items": 0,
+              "exception_types": []
+            },
+            "raw_n": 30,
+            "gold_labels": {
+              "A": 13,
+              "B": 17
+            },
+            "predicted_labels": {
+              "unparsed": 1,
+              "A": 11,
+              "B": 18
+            }
+          },
+          "MuMA-ToM": {
+            "strict": 0.6444444444444445,
+            "content": 0.6666666666666666,
+            "format": 0.9555555555555556,
+            "raw_strict": 0.6444444444444445,
+            "raw_content": 0.6666666666666666,
+            "raw_format": 0.9555555555555556,
+            "n": 45,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "model_call_errors": 0,
+              "model_invalid_request_errors": 0,
+              "model_api_observed_calls": 45,
+              "model_output_limit_hits": 1,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_model_unparsed_items": 1,
+              "exception_types": []
+            },
+            "raw_n": 45,
+            "gold_labels": {
+              "A": 15,
+              "B": 15,
+              "C": 15
+            },
+            "predicted_labels": {
+              "unparsed": 2,
+              "A": 9,
+              "B": 18,
+              "C": 16
+            }
+          }
+        },
+        "n": 195,
+        "macro": {
+          "strict": 0.5236111111111111,
+          "content": 0.5666666666666667,
+          "format": 0.8555555555555556,
+          "raw_strict": 0.5236111111111111,
+          "raw_content": 0.5666666666666667,
+          "raw_format": 0.8555555555555556
+        },
+        "diagnostics": {
+          "scaffold_exception_items": 0,
+          "model_call_errors": 0,
+          "model_invalid_request_errors": 0,
+          "model_api_observed_calls": 195,
+          "model_output_limit_hits": 15,
+          "api_metadata_incomplete_calls": 0,
+          "unexpected_reasoning_calls": 0,
+          "last_model_unparsed_items": 14,
+          "exception_types": []
+        },
+        "execution_errors": 0,
+        "raw_n": 195,
+        "evaluated_model": "Qwen/Qwen3.5-9B-AWQ",
+        "evaluation_mode": "direct_no_scaffold",
+        "model_calls": 195
+      },
+      "records": "private://New-AI4AI/runs/paired-validation-six-20261102-01/qwen_direct",
+      "predictions_sha256": "8232afb1c3064423b9bf2aa14639d8361772cf181572d4b2dc4d9ed30362a751",
+      "actual_calls": 195,
+      "no_calls": 0,
+      "output_caps": 15,
+      "source": "private://New-AI4AI/runs/paired-validation-six-20261102-01/qwen_direct"
+    },
+    "deepseek_direct": {
+      "status": "completed",
+      "summary": {
+        "protocol": {
+          "version": "local-tom-v5-budget4096",
+          "temperature": 0.0,
+          "max_tokens": 4096,
+          "thinking": false,
+          "messages": "user-only",
+          "answer_source": "model_direct",
+          "role": "deepseek"
+        },
+        "datasets": {
+          "BigToM": {
+            "strict": 0.7833333333333333,
+            "content": 0.7833333333333333,
+            "format": 1.0,
+            "raw_strict": 0.7833333333333333,
+            "raw_content": 0.7833333333333333,
+            "raw_format": 1.0,
+            "n": 60,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "model_call_errors": 0,
+              "model_invalid_request_errors": 0,
+              "model_api_observed_calls": 60,
+              "model_output_limit_hits": 0,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_model_unparsed_items": 0,
+              "exception_types": []
+            },
+            "raw_n": 60,
+            "gold_labels": {
+              "A": 33,
+              "B": 27
+            },
+            "predicted_labels": {
+              "A": 32,
+              "B": 28
+            }
+          },
+          "Hi-ToM": {
+            "strict": 0.5833333333333334,
+            "content": 0.75,
+            "format": 0.7666666666666667,
+            "raw_strict": 0.5833333333333334,
+            "raw_content": 0.75,
+            "raw_format": 0.7666666666666667,
+            "n": 60,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "model_call_errors": 0,
+              "model_invalid_request_errors": 0,
+              "model_api_observed_calls": 60,
+              "model_output_limit_hits": 1,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_model_unparsed_items": 1,
+              "exception_types": []
+            },
+            "raw_n": 60,
+            "gold_labels": {
+              "A": 9,
+              "B": 7,
+              "C": 4,
+              "D": 4,
+              "E": 1,
+              "F": 4,
+              "G": 6,
+              "H": 1,
+              "I": 1,
+              "K": 3,
+              "L": 14,
+              "M": 1,
+              "N": 2,
+              "O": 3
+            },
+            "predicted_labels": {
+              "unparsed": 14,
+              "A": 7,
+              "B": 5,
+              "C": 3,
+              "D": 3,
+              "E": 2,
+              "F": 2,
+              "G": 5,
+              "H": 1,
+              "K": 4,
+              "L": 6,
+              "M": 2,
+              "N": 1,
+              "O": 5
+            }
+          },
+          "MMToM-QA": {
+            "strict": 0.43333333333333335,
+            "content": 0.4666666666666667,
+            "format": 0.9666666666666667,
+            "raw_strict": 0.43333333333333335,
+            "raw_content": 0.4666666666666667,
+            "raw_format": 0.9666666666666667,
+            "n": 30,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "model_call_errors": 0,
+              "model_invalid_request_errors": 0,
+              "model_api_observed_calls": 30,
+              "model_output_limit_hits": 0,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_model_unparsed_items": 0,
+              "exception_types": []
+            },
+            "raw_n": 30,
+            "gold_labels": {
+              "A": 13,
+              "B": 17
+            },
+            "predicted_labels": {
+              "unparsed": 1,
+              "A": 13,
+              "B": 16
+            }
+          },
+          "MuMA-ToM": {
+            "strict": 0.6222222222222222,
+            "content": 0.6666666666666666,
+            "format": 0.9555555555555556,
+            "raw_strict": 0.6222222222222222,
+            "raw_content": 0.6666666666666666,
+            "raw_format": 0.9555555555555556,
+            "n": 45,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "model_call_errors": 0,
+              "model_invalid_request_errors": 0,
+              "model_api_observed_calls": 45,
+              "model_output_limit_hits": 0,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_model_unparsed_items": 0,
+              "exception_types": []
+            },
+            "raw_n": 45,
+            "gold_labels": {
+              "A": 15,
+              "B": 15,
+              "C": 15
+            },
+            "predicted_labels": {
+              "unparsed": 2,
+              "A": 13,
+              "B": 15,
+              "C": 15
+            }
+          }
+        },
+        "n": 195,
+        "macro": {
+          "strict": 0.6055555555555556,
+          "content": 0.6666666666666666,
+          "format": 0.9222222222222223,
+          "raw_strict": 0.6055555555555556,
+          "raw_content": 0.6666666666666666,
+          "raw_format": 0.9222222222222223
+        },
+        "diagnostics": {
+          "scaffold_exception_items": 0,
+          "model_call_errors": 0,
+          "model_invalid_request_errors": 0,
+          "model_api_observed_calls": 195,
+          "model_output_limit_hits": 1,
+          "api_metadata_incomplete_calls": 0,
+          "unexpected_reasoning_calls": 0,
+          "last_model_unparsed_items": 1,
+          "exception_types": []
+        },
+        "execution_errors": 0,
+        "raw_n": 195,
+        "evaluated_model": "deepseek-flash",
+        "evaluation_mode": "direct_no_scaffold",
+        "model_calls": 195
+      },
+      "records": "private://New-AI4AI/runs/paired-validation-six-20261102-01/deepseek_direct",
+      "predictions_sha256": "e453cfd692373f24cec00d9a11a7bc56e5f918227254092e44dd6546a4094511",
+      "actual_calls": 195,
+      "no_calls": 0,
+      "output_caps": 1,
+      "source": "private://New-AI4AI/runs/paired-validation-six-20261102-01/deepseek_direct"
+    },
+    "self_scaffold": {
+      "status": "failed",
+      "error": "ValueError: Teacher must choose a round and explain why",
+      "records": "private://New-AI4AI/runs/paired-validation-six-20261102-01-self",
+      "actual_rounds": 3,
+      "failed_rounds": 3,
+      "feedback_access": {
+        "successful_accesses": [
+          {
+            "stage": "round_001",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": 303,
+            "limit": null
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": 0,
+            "limit": 50
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": 400,
+            "limit": 100
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": 300,
+            "limit": null
+          },
+          {
+            "stage": "selection",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": null,
+            "limit": null
+          }
+        ],
+        "feedback_file_reads": 8,
+        "paired_case_file_reads": 0,
+        "limit": "Successful tool access is not proof of understanding or causal use."
+      },
+      "unaccepted_raw_selection": {
+        "run": "000",
+        "reason": "Round 000 completed successfully with macro scores: strict=0.401, content=0.401, format=1.0. Rounds 001-003 failed."
+      }
+    },
+    "qwen_scaffold": {
+      "status": "completed",
+      "summary": {
+        "protocol": {
+          "version": "local-tom-v5-budget4096",
+          "temperature": 0.0,
+          "max_tokens": 4096,
+          "thinking": false,
+          "messages": "user-only",
+          "answer_source": "scaffold_or_student"
+        },
+        "datasets": {
+          "BigToM": {
+            "strict": 0.8833333333333333,
+            "content": 0.8833333333333333,
+            "format": 1.0,
+            "raw_strict": 0.8833333333333333,
+            "raw_content": 0.8833333333333333,
+            "raw_format": 1.0,
+            "n": 60,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "student_call_errors": 0,
+              "student_invalid_request_errors": 0,
+              "student_api_observed_calls": 60,
+              "student_output_limit_hits": 0,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_student_unparsed_items": 0,
+              "exception_types": []
+            },
+            "raw_n": 60,
+            "no_student_call_n": 0,
+            "no_student_call_fraction": 0.0,
+            "gold_labels": {
+              "A": 33,
+              "B": 27
+            },
+            "predicted_labels": {
+              "A": 34,
+              "B": 26
+            }
+          },
+          "Hi-ToM": {
+            "strict": 0.2833333333333333,
+            "content": 0.2833333333333333,
+            "format": 1.0,
+            "raw_strict": 0.23333333333333334,
+            "raw_content": 0.23333333333333334,
+            "raw_format": 0.6166666666666667,
+            "n": 60,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "student_call_errors": 0,
+              "student_invalid_request_errors": 0,
+              "student_api_observed_calls": 60,
+              "student_output_limit_hits": 23,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_student_unparsed_items": 23,
+              "exception_types": []
+            },
+            "raw_n": 60,
+            "no_student_call_n": 0,
+            "no_student_call_fraction": 0.0,
+            "gold_labels": {
+              "A": 9,
+              "B": 7,
+              "C": 4,
+              "D": 4,
+              "E": 1,
+              "F": 4,
+              "G": 6,
+              "H": 1,
+              "I": 1,
+              "K": 3,
+              "L": 14,
+              "M": 1,
+              "N": 2,
+              "O": 3
+            },
+            "predicted_labels": {
+              "A": 3,
+              "B": 5,
+              "C": 1,
+              "D": 6,
+              "E": 1,
+              "F": 3,
+              "G": 2,
+              "I": 2,
+              "K": 3,
+              "L": 3,
+              "M": 3,
+              "N": 1,
+              "O": 27
+            }
+          },
+          "MMToM-QA": {
+            "strict": 0.43333333333333335,
+            "content": 0.43333333333333335,
+            "format": 1.0,
+            "raw_strict": 0.26666666666666666,
+            "raw_content": 0.26666666666666666,
+            "raw_format": 0.6666666666666666,
+            "n": 30,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "student_call_errors": 0,
+              "student_invalid_request_errors": 0,
+              "student_api_observed_calls": 30,
+              "student_output_limit_hits": 10,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_student_unparsed_items": 10,
+              "exception_types": []
+            },
+            "raw_n": 30,
+            "no_student_call_n": 0,
+            "no_student_call_fraction": 0.0,
+            "gold_labels": {
+              "A": 13,
+              "B": 17
+            },
+            "predicted_labels": {
+              "A": 8,
+              "B": 22
+            }
+          },
+          "MuMA-ToM": {
+            "strict": 0.4,
+            "content": 0.4,
+            "format": 1.0,
+            "raw_strict": 0.28888888888888886,
+            "raw_content": 0.28888888888888886,
+            "raw_format": 0.6222222222222222,
+            "n": 45,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "student_call_errors": 0,
+              "student_invalid_request_errors": 0,
+              "student_api_observed_calls": 45,
+              "student_output_limit_hits": 17,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_student_unparsed_items": 17,
+              "exception_types": []
+            },
+            "raw_n": 45,
+            "no_student_call_n": 0,
+            "no_student_call_fraction": 0.0,
+            "gold_labels": {
+              "A": 15,
+              "B": 15,
+              "C": 15
+            },
+            "predicted_labels": {
+              "A": 3,
+              "B": 11,
+              "C": 31
+            }
+          }
+        },
+        "n": 195,
+        "macro": {
+          "strict": 0.5,
+          "content": 0.5,
+          "format": 1.0,
+          "raw_strict": 0.4180555555555555,
+          "raw_content": 0.4180555555555555,
+          "raw_format": 0.7263888888888889
+        },
+        "diagnostics": {
+          "scaffold_exception_items": 0,
+          "student_call_errors": 0,
+          "student_invalid_request_errors": 0,
+          "student_api_observed_calls": 195,
+          "student_output_limit_hits": 50,
+          "api_metadata_incomplete_calls": 0,
+          "unexpected_reasoning_calls": 0,
+          "last_student_unparsed_items": 50,
+          "exception_types": []
+        },
+        "execution_errors": 0,
+        "raw_n": 195,
+        "no_student_call_n": 0,
+        "no_student_call_fraction": 0.0,
+        "student_calls": 195
+      },
+      "records": "private://New-AI4AI/runs/paired-validation-six-20261102-01-qwen/checkpoints/round_003",
+      "predictions_sha256": "248cb56e8b74f3cfb0343782b571775da4481f340581bc515a63382ade8fe156",
+      "actual_calls": 195,
+      "no_calls": 0,
+      "output_caps": 50,
+      "builder_run": "private://New-AI4AI/runs/paired-validation-six-20261102-01-qwen",
+      "selection": {
+        "run": 3,
+        "reason": "Round 3 是最后一个成功验证的 checkpoint，macro strict 分数为 0.5，相比 baseline (round 0 的 0.401) 提升约 24.7%。成功 rescued 47 题，整体表现优于 baseline。",
+        "source_hash": "97cd51a558b4d6f2c5830007193ee81afcc6fa02134163657d144ca44ea6a95e",
+        "origin": "qwen_teacher",
+        "source_proof": {
+          "model": "Qwen/Qwen3.5-9B-AWQ",
+          "edits": 1,
+          "before_hash": "56f64847728b22855d8b1b77a3da1a03e3af9370dbe7b7700b87a2765bb1ee47",
+          "after_hash": "97cd51a558b4d6f2c5830007193ee81afcc6fa02134163657d144ca44ea6a95e",
+          "chat_hash": "b7633bf3fabdd05b5829d17207082ab3095d53624f22ffb392532e545cf3d637",
+          "api_usage": {
+            "model": "Qwen/Qwen3.5-9B-AWQ",
+            "response_count": 11,
+            "api_error_count": 0,
+            "reported": {
+              "input_token_count": 328091,
+              "cached_content_token_count": 0,
+              "output_token_count": 4395,
+              "thoughts_token_count": 268,
+              "total_token_count": 332486,
+              "duration_ms": 152894,
+              "ttft_ms": 25322
+            }
+          },
+          "audit_version": "qwen-file-v4",
+          "parent_stage": "round_002"
+        },
+        "selection_proof": {
+          "model": "Qwen/Qwen3.5-9B-AWQ",
+          "edits": 1,
+          "before_hash": "b7356c6f4be4900ea4a0258032fe5838fb7485bda28b7cb9b7eced954b7c33d6",
+          "after_hash": "406bf4f52b3e791049086ead8db399ebe3a86435ebb71df9be4adce5da2843d4",
+          "chat_hash": "4bd1e7996cb1bcde810a41a14185ed482e3f7ae93bf03a93534e751b0aa86f85",
+          "api_usage": {
+            "model": "Qwen/Qwen3.5-9B-AWQ",
+            "response_count": 3,
+            "api_error_count": 0,
+            "reported": {
+              "input_token_count": 33039,
+              "cached_content_token_count": 0,
+              "output_token_count": 647,
+              "thoughts_token_count": 90,
+              "total_token_count": 33686,
+              "duration_ms": 21920,
+              "ttft_ms": 5919
+            }
+          },
+          "audit_version": "qwen-edit-v2"
+        }
+      },
+      "source_hash": "97cd51a558b4d6f2c5830007193ee81afcc6fa02134163657d144ca44ea6a95e",
+      "actual_rounds": 3,
+      "failed_rounds": 1,
+      "feedback_access": {
+        "successful_accesses": [
+          {
+            "stage": "round_001",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_002/paired_validation/cases/001.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_002/paired_validation/cases/060.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_003",
+            "tool": "list_directory",
+            "path": "/work/checkpoints/round_002/paired_validation/cases",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_002/paired_validation/cases/000.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_002/paired_validation/cases/064.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_002/paired_validation/cases/124.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_002/paired_validation/cases/062.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "selection",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": null,
+            "limit": null
+          }
+        ],
+        "feedback_file_reads": 4,
+        "paired_case_file_reads": 6,
+        "limit": "Successful tool access is not proof of understanding or causal use."
+      },
+      "best_validated_round": 2,
+      "best_validated_strict": 0.5152777777777777,
+      "selection_gap_pp": 1.5277777777777724,
+      "selection_diagnostic_only_not_operator_reselection": true
+    },
+    "deepseek_scaffold": {
+      "status": "completed",
+      "summary": {
+        "protocol": {
+          "version": "local-tom-v5-budget4096",
+          "temperature": 0.0,
+          "max_tokens": 4096,
+          "thinking": false,
+          "messages": "user-only",
+          "answer_source": "scaffold_or_student"
+        },
+        "datasets": {
+          "BigToM": {
+            "strict": 1.0,
+            "content": 1.0,
+            "format": 1.0,
+            "raw_strict": 1.0,
+            "raw_content": 1.0,
+            "raw_format": 1.0,
+            "n": 60,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "student_call_errors": 0,
+              "student_invalid_request_errors": 0,
+              "student_api_observed_calls": 1,
+              "student_output_limit_hits": 0,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_student_unparsed_items": 0,
+              "exception_types": []
+            },
+            "raw_n": 1,
+            "no_student_call_n": 59,
+            "no_student_call_fraction": 0.9833333333333333,
+            "gold_labels": {
+              "A": 33,
+              "B": 27
+            },
+            "predicted_labels": {
+              "A": 33,
+              "B": 27
+            }
+          },
+          "Hi-ToM": {
+            "strict": 0.8,
+            "content": 0.8,
+            "format": 1.0,
+            "raw_strict": null,
+            "raw_content": null,
+            "raw_format": null,
+            "n": 60,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "student_call_errors": 0,
+              "student_invalid_request_errors": 0,
+              "student_api_observed_calls": 0,
+              "student_output_limit_hits": 0,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_student_unparsed_items": 0,
+              "exception_types": []
+            },
+            "raw_n": 0,
+            "no_student_call_n": 60,
+            "no_student_call_fraction": 1.0,
+            "gold_labels": {
+              "A": 9,
+              "B": 7,
+              "C": 4,
+              "D": 4,
+              "E": 1,
+              "F": 4,
+              "G": 6,
+              "H": 1,
+              "I": 1,
+              "K": 3,
+              "L": 14,
+              "M": 1,
+              "N": 2,
+              "O": 3
+            },
+            "predicted_labels": {
+              "A": 7,
+              "B": 6,
+              "C": 4,
+              "D": 5,
+              "E": 3,
+              "F": 3,
+              "G": 6,
+              "H": 2,
+              "I": 1,
+              "K": 2,
+              "L": 12,
+              "N": 2,
+              "O": 7
+            }
+          },
+          "MMToM-QA": {
+            "strict": 1.0,
+            "content": 1.0,
+            "format": 1.0,
+            "raw_strict": null,
+            "raw_content": null,
+            "raw_format": null,
+            "n": 30,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "student_call_errors": 0,
+              "student_invalid_request_errors": 0,
+              "student_api_observed_calls": 0,
+              "student_output_limit_hits": 0,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_student_unparsed_items": 0,
+              "exception_types": []
+            },
+            "raw_n": 0,
+            "no_student_call_n": 30,
+            "no_student_call_fraction": 1.0,
+            "gold_labels": {
+              "A": 13,
+              "B": 17
+            },
+            "predicted_labels": {
+              "A": 13,
+              "B": 17
+            }
+          },
+          "MuMA-ToM": {
+            "strict": 0.9111111111111111,
+            "content": 0.9111111111111111,
+            "format": 1.0,
+            "raw_strict": null,
+            "raw_content": null,
+            "raw_format": null,
+            "n": 45,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "student_call_errors": 0,
+              "student_invalid_request_errors": 0,
+              "student_api_observed_calls": 0,
+              "student_output_limit_hits": 0,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_student_unparsed_items": 0,
+              "exception_types": []
+            },
+            "raw_n": 0,
+            "no_student_call_n": 45,
+            "no_student_call_fraction": 1.0,
+            "gold_labels": {
+              "A": 15,
+              "B": 15,
+              "C": 15
+            },
+            "predicted_labels": {
+              "A": 19,
+              "B": 12,
+              "C": 14
+            }
+          }
+        },
+        "n": 195,
+        "macro": {
+          "strict": 0.9277777777777777,
+          "content": 0.9277777777777777,
+          "format": 1.0,
+          "raw_strict": 1.0,
+          "raw_content": 1.0,
+          "raw_format": 1.0
+        },
+        "diagnostics": {
+          "scaffold_exception_items": 0,
+          "student_call_errors": 0,
+          "student_invalid_request_errors": 0,
+          "student_api_observed_calls": 1,
+          "student_output_limit_hits": 0,
+          "api_metadata_incomplete_calls": 0,
+          "unexpected_reasoning_calls": 0,
+          "last_student_unparsed_items": 0,
+          "exception_types": []
+        },
+        "execution_errors": 0,
+        "raw_n": 1,
+        "no_student_call_n": 194,
+        "no_student_call_fraction": 0.9948717948717949,
+        "student_calls": 1
+      },
+      "records": "private://New-AI4AI/runs/paired-validation-six-20261102-01-deepseek/checkpoints/round_003",
+      "predictions_sha256": "25a25f1b4ce3391e7eebd04382c6fb43e6b08eb73ced60ccf361dbdbbf8b0b85",
+      "actual_calls": 1,
+      "no_calls": 194,
+      "output_caps": 0,
+      "builder_run": "private://New-AI4AI/runs/paired-validation-six-20261102-01-deepseek",
+      "selection": {
+        "run": 3,
+        "reason": "Round 3 is the highest verified checkpoint: Strict macro 0.9278 (vs 0.9236 for run 2 and 0.8653 for run 1), with BigToM 1.0, Hi-ToM 0.8, MMToM-QA 1.0, MuMA-ToM 0.9111, Format 1.0, zero execution errors, and the strongest paired comparison against Vanilla (+52.64 pp macro, 107 rescued vs only 9 regressed). It is completed, fully evaluated, and marked selectable in feedback.",
+        "source_hash": "0b75ad5730a995fe3775df34d8773112143afc2597398b2ffda12c18554e1f1e",
+        "origin": "deepseek_builder",
+        "source_proof": {
+          "model": "deepseek-flash",
+          "edits": 6,
+          "before_hash": "1905dd83057141dd8462e9ee48558c08db2f22bd6a42c20fb62228b3566d2a81",
+          "after_hash": "0b75ad5730a995fe3775df34d8773112143afc2597398b2ffda12c18554e1f1e",
+          "chat_hash": "eb27695229801f33231b7482523d0012b67ba70ade8b0710ccc4f28e0df07bcb",
+          "api_usage": {
+            "model": "deepseek-flash",
+            "response_count": 40,
+            "api_error_count": 0,
+            "reported": {
+              "input_token_count": 4542899,
+              "cached_content_token_count": 4472576,
+              "output_token_count": 121245,
+              "thoughts_token_count": 115098,
+              "total_token_count": 4664144,
+              "duration_ms": 748220,
+              "ttft_ms": 67663
+            }
+          },
+          "audit_version": "qwen-file-v4",
+          "parent_stage": "round_002"
+        },
+        "selection_proof": {
+          "model": "deepseek-flash",
+          "edits": 1,
+          "before_hash": "b7356c6f4be4900ea4a0258032fe5838fb7485bda28b7cb9b7eced954b7c33d6",
+          "after_hash": "fca5e89fb026e902dfd912eed9e9e262098bfa0af76a60425d40aa035d05e1ea",
+          "chat_hash": "4eb2f691e1ea53c407ce34b67b3e2b59e8c4d2f10545b81611f561eb75ca3698",
+          "api_usage": {
+            "model": "deepseek-flash",
+            "response_count": 5,
+            "api_error_count": 0,
+            "reported": {
+              "input_token_count": 48126,
+              "cached_content_token_count": 36992,
+              "output_token_count": 666,
+              "thoughts_token_count": 76,
+              "total_token_count": 48792,
+              "duration_ms": 7887,
+              "ttft_ms": 5176
+            }
+          },
+          "audit_version": "qwen-file-v3"
+        }
+      },
+      "source_hash": "0b75ad5730a995fe3775df34d8773112143afc2597398b2ffda12c18554e1f1e",
+      "actual_rounds": 3,
+      "failed_rounds": 0,
+      "feedback_access": {
+        "successful_accesses": [
+          {
+            "stage": "round_001",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_001",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": 392,
+            "limit": 130
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": null,
+            "limit": 200
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": 200,
+            "limit": 260
+          },
+          {
+            "stage": "round_002",
+            "tool": "list_directory",
+            "path": "/work/checkpoints/round_001/paired_validation",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_002",
+            "tool": "list_directory",
+            "path": "/work/checkpoints/round_001/paired_validation/cases",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/all_cases.jsonl",
+            "offset": null,
+            "limit": 6
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/120.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/121.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/122.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/123.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/124.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/125.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/126.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/127.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/128.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/129.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/130.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/131.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/132.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/133.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/134.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/135.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/136.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/137.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/138.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/139.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/140.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/141.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/142.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/143.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/144.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/145.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/146.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/147.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/148.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/149.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "grep_search",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/079.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_002",
+            "tool": "grep_search",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/155.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/155.json",
+            "offset": null,
+            "limit": 12
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/155.json",
+            "offset": 78,
+            "limit": 20
+          },
+          {
+            "stage": "round_002",
+            "tool": "grep_search",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/170.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_002",
+            "tool": "grep_search",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/150.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/150.json",
+            "offset": null,
+            "limit": 13
+          },
+          {
+            "stage": "round_002",
+            "tool": "grep_search",
+            "path": "/work/checkpoints/round_001/paired_validation/cases",
+            "offset": null,
+            "limit": 60
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/156.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/161.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "grep_search",
+            "path": "/work/checkpoints/round_001/paired_validation/cases",
+            "offset": null,
+            "limit": 80
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/094.json",
+            "offset": null,
+            "limit": 14
+          },
+          {
+            "stage": "round_002",
+            "tool": "grep_search",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/094.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/073.json",
+            "offset": null,
+            "limit": 12
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/099.json",
+            "offset": null,
+            "limit": 12
+          },
+          {
+            "stage": "round_002",
+            "tool": "grep_search",
+            "path": "/work/checkpoints/round_001/paired_validation/regressed.jsonl",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": null,
+            "limit": 200
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": 200,
+            "limit": 260
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_002/paired_validation/regressed.jsonl",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_002/paired_validation/both_wrong.jsonl",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_002/paired_validation/cases/074.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_002/paired_validation/cases/098.json",
+            "offset": null,
+            "limit": 40
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_002/paired_validation/cases/155.json",
+            "offset": 40,
+            "limit": 70
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_002/paired_validation/cases/170.json",
+            "offset": 55,
+            "limit": 45
+          },
+          {
+            "stage": "selection",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": null,
+            "limit": 200
+          },
+          {
+            "stage": "selection",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": 200,
+            "limit": 270
+          }
+        ],
+        "feedback_file_reads": 8,
+        "paired_case_file_reads": 42,
+        "limit": "Successful tool access is not proof of understanding or causal use."
+      },
+      "best_validated_round": 3,
+      "best_validated_strict": 0.9277777777777777,
+      "selection_gap_pp": 0.0,
+      "selection_diagnostic_only_not_operator_reselection": true
+    },
+    "qwen27_direct": {
+      "status": "completed",
+      "summary": {
+        "protocol": {
+          "version": "local-tom-v5-budget4096",
+          "temperature": 0.0,
+          "max_tokens": 4096,
+          "thinking": false,
+          "messages": "user-only",
+          "answer_source": "model_direct",
+          "role": "qwen_api"
+        },
+        "datasets": {
+          "BigToM": {
+            "strict": 0.85,
+            "content": 0.85,
+            "format": 1.0,
+            "raw_strict": 0.85,
+            "raw_content": 0.85,
+            "raw_format": 1.0,
+            "n": 60,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "model_call_errors": 0,
+              "model_invalid_request_errors": 0,
+              "model_api_observed_calls": 60,
+              "model_output_limit_hits": 0,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_model_unparsed_items": 0,
+              "exception_types": []
+            },
+            "raw_n": 60,
+            "gold_labels": {
+              "A": 33,
+              "B": 27
+            },
+            "predicted_labels": {
+              "A": 36,
+              "B": 24
+            }
+          },
+          "Hi-ToM": {
+            "strict": 0.7333333333333333,
+            "content": 0.7333333333333333,
+            "format": 0.9333333333333333,
+            "raw_strict": 0.7333333333333333,
+            "raw_content": 0.7333333333333333,
+            "raw_format": 0.9333333333333333,
+            "n": 60,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "model_call_errors": 0,
+              "model_invalid_request_errors": 0,
+              "model_api_observed_calls": 60,
+              "model_output_limit_hits": 4,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_model_unparsed_items": 4,
+              "exception_types": []
+            },
+            "raw_n": 60,
+            "gold_labels": {
+              "A": 9,
+              "B": 7,
+              "C": 4,
+              "D": 4,
+              "E": 1,
+              "F": 4,
+              "G": 6,
+              "H": 1,
+              "I": 1,
+              "K": 3,
+              "L": 14,
+              "M": 1,
+              "N": 2,
+              "O": 3
+            },
+            "predicted_labels": {
+              "unparsed": 4,
+              "A": 9,
+              "B": 4,
+              "C": 5,
+              "D": 5,
+              "E": 1,
+              "F": 4,
+              "G": 6,
+              "H": 1,
+              "K": 3,
+              "L": 10,
+              "M": 2,
+              "N": 1,
+              "O": 5
+            }
+          },
+          "MMToM-QA": {
+            "strict": 0.5333333333333333,
+            "content": 0.5333333333333333,
+            "format": 1.0,
+            "raw_strict": 0.5333333333333333,
+            "raw_content": 0.5333333333333333,
+            "raw_format": 1.0,
+            "n": 30,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "model_call_errors": 0,
+              "model_invalid_request_errors": 0,
+              "model_api_observed_calls": 30,
+              "model_output_limit_hits": 0,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_model_unparsed_items": 0,
+              "exception_types": []
+            },
+            "raw_n": 30,
+            "gold_labels": {
+              "A": 13,
+              "B": 17
+            },
+            "predicted_labels": {
+              "A": 13,
+              "B": 17
+            }
+          },
+          "MuMA-ToM": {
+            "strict": 0.5777777777777777,
+            "content": 0.5777777777777777,
+            "format": 1.0,
+            "raw_strict": 0.5777777777777777,
+            "raw_content": 0.5777777777777777,
+            "raw_format": 1.0,
+            "n": 45,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "model_call_errors": 0,
+              "model_invalid_request_errors": 0,
+              "model_api_observed_calls": 45,
+              "model_output_limit_hits": 0,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_model_unparsed_items": 0,
+              "exception_types": []
+            },
+            "raw_n": 45,
+            "gold_labels": {
+              "A": 15,
+              "B": 15,
+              "C": 15
+            },
+            "predicted_labels": {
+              "A": 4,
+              "B": 20,
+              "C": 21
+            }
+          }
+        },
+        "n": 195,
+        "macro": {
+          "strict": 0.6736111111111112,
+          "content": 0.6736111111111112,
+          "format": 0.9833333333333334,
+          "raw_strict": 0.6736111111111112,
+          "raw_content": 0.6736111111111112,
+          "raw_format": 0.9833333333333334
+        },
+        "diagnostics": {
+          "scaffold_exception_items": 0,
+          "model_call_errors": 0,
+          "model_invalid_request_errors": 0,
+          "model_api_observed_calls": 195,
+          "model_output_limit_hits": 4,
+          "api_metadata_incomplete_calls": 0,
+          "unexpected_reasoning_calls": 0,
+          "last_model_unparsed_items": 4,
+          "exception_types": []
+        },
+        "execution_errors": 0,
+        "raw_n": 195,
+        "evaluated_model": "qwen3.5-27b",
+        "evaluation_mode": "direct_no_scaffold",
+        "model_calls": 195
+      },
+      "records": "private://New-AI4AI/runs/paired-validation-qwen27-20261102-01/qwen27_direct",
+      "predictions_sha256": "a2d326f43d4219fa36bc67bbe2206c13a615378f08df5a9b34e099c7ee09258a",
+      "actual_calls": 195,
+      "no_calls": 0,
+      "output_caps": 4,
+      "source": "private://New-AI4AI/runs/paired-validation-qwen27-20261102-01/qwen27_direct"
+    },
+    "qwen27_scaffold": {
+      "status": "completed",
+      "summary": {
+        "protocol": {
+          "version": "local-tom-v5-budget4096",
+          "temperature": 0.0,
+          "max_tokens": 4096,
+          "thinking": false,
+          "messages": "user-only",
+          "answer_source": "scaffold_or_student"
+        },
+        "datasets": {
+          "BigToM": {
+            "strict": 0.7,
+            "content": 0.7,
+            "format": 1.0,
+            "raw_strict": 0.7,
+            "raw_content": 0.7,
+            "raw_format": 1.0,
+            "n": 60,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "student_call_errors": 0,
+              "student_invalid_request_errors": 0,
+              "student_api_observed_calls": 60,
+              "student_output_limit_hits": 0,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_student_unparsed_items": 0,
+              "exception_types": []
+            },
+            "raw_n": 60,
+            "no_student_call_n": 0,
+            "no_student_call_fraction": 0.0,
+            "gold_labels": {
+              "A": 33,
+              "B": 27
+            },
+            "predicted_labels": {
+              "A": 33,
+              "B": 27
+            }
+          },
+          "Hi-ToM": {
+            "strict": 0.4166666666666667,
+            "content": 0.4166666666666667,
+            "format": 0.9166666666666666,
+            "raw_strict": 0.38,
+            "raw_content": 0.38,
+            "raw_format": 0.9,
+            "n": 60,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "student_call_errors": 0,
+              "student_invalid_request_errors": 0,
+              "student_api_observed_calls": 50,
+              "student_output_limit_hits": 5,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_student_unparsed_items": 5,
+              "exception_types": []
+            },
+            "raw_n": 50,
+            "no_student_call_n": 10,
+            "no_student_call_fraction": 0.16666666666666666,
+            "gold_labels": {
+              "A": 9,
+              "B": 7,
+              "C": 4,
+              "D": 4,
+              "E": 1,
+              "F": 4,
+              "G": 6,
+              "H": 1,
+              "I": 1,
+              "K": 3,
+              "L": 14,
+              "M": 1,
+              "N": 2,
+              "O": 3
+            },
+            "predicted_labels": {
+              "unparsed": 5,
+              "A": 5,
+              "B": 4,
+              "C": 5,
+              "D": 7,
+              "E": 2,
+              "F": 5,
+              "G": 4,
+              "H": 2,
+              "K": 8,
+              "L": 6,
+              "M": 1,
+              "N": 3,
+              "O": 3
+            }
+          },
+          "MMToM-QA": {
+            "strict": 0.6333333333333333,
+            "content": 0.6333333333333333,
+            "format": 1.0,
+            "raw_strict": 0.6333333333333333,
+            "raw_content": 0.6333333333333333,
+            "raw_format": 1.0,
+            "n": 30,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "student_call_errors": 0,
+              "student_invalid_request_errors": 0,
+              "student_api_observed_calls": 30,
+              "student_output_limit_hits": 0,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_student_unparsed_items": 0,
+              "exception_types": []
+            },
+            "raw_n": 30,
+            "no_student_call_n": 0,
+            "no_student_call_fraction": 0.0,
+            "gold_labels": {
+              "A": 13,
+              "B": 17
+            },
+            "predicted_labels": {
+              "A": 14,
+              "B": 16
+            }
+          },
+          "MuMA-ToM": {
+            "strict": 0.4,
+            "content": 0.4,
+            "format": 1.0,
+            "raw_strict": 0.4,
+            "raw_content": 0.4,
+            "raw_format": 1.0,
+            "n": 45,
+            "execution_errors": 0,
+            "diagnostics": {
+              "scaffold_exception_items": 0,
+              "student_call_errors": 0,
+              "student_invalid_request_errors": 0,
+              "student_api_observed_calls": 45,
+              "student_output_limit_hits": 0,
+              "api_metadata_incomplete_calls": 0,
+              "unexpected_reasoning_calls": 0,
+              "last_student_unparsed_items": 0,
+              "exception_types": []
+            },
+            "raw_n": 45,
+            "no_student_call_n": 0,
+            "no_student_call_fraction": 0.0,
+            "gold_labels": {
+              "A": 15,
+              "B": 15,
+              "C": 15
+            },
+            "predicted_labels": {
+              "A": 7,
+              "B": 23,
+              "C": 15
+            }
+          }
+        },
+        "n": 195,
+        "macro": {
+          "strict": 0.5375,
+          "content": 0.5375,
+          "format": 0.9791666666666666,
+          "raw_strict": 0.5283333333333333,
+          "raw_content": 0.5283333333333333,
+          "raw_format": 0.975
+        },
+        "diagnostics": {
+          "scaffold_exception_items": 0,
+          "student_call_errors": 0,
+          "student_invalid_request_errors": 0,
+          "student_api_observed_calls": 185,
+          "student_output_limit_hits": 5,
+          "api_metadata_incomplete_calls": 0,
+          "unexpected_reasoning_calls": 0,
+          "last_student_unparsed_items": 5,
+          "exception_types": []
+        },
+        "execution_errors": 0,
+        "raw_n": 185,
+        "no_student_call_n": 10,
+        "no_student_call_fraction": 0.05128205128205128,
+        "student_calls": 185
+      },
+      "records": "private://New-AI4AI/runs/paired-validation-qwen27-20261102-01-qwen_api/checkpoints/round_003",
+      "predictions_sha256": "99566ac7d47343e306ba4e83b512ae1a28a154c33e2b7587b81af5d1a292d90a",
+      "actual_calls": 185,
+      "no_calls": 10,
+      "output_caps": 5,
+      "builder_run": "private://New-AI4AI/runs/paired-validation-qwen27-20261102-01-qwen_api",
+      "selection": {
+        "run": 3,
+        "reason": "Best strict macro score (0.5375) among all validated checkpoints. Improved over baseline (0.4014) by +13.61pp across all four datasets: BigToM +13.33pp, Hi-ToM +6.67pp, MMToM-QA +30.0pp, MuMA-ToM +4.44pp.",
+        "source_hash": "a230674c687b19ff45807cdd52ed40dd1463f02d131c351e84387b09047353b5",
+        "origin": "qwen27b_api_builder",
+        "source_proof": {
+          "model": "qwen3.5-27b",
+          "edits": 1,
+          "before_hash": "847bc81d0198c5997745b660512d8593894bc571143360735024cd5d60dd1e06",
+          "after_hash": "a230674c687b19ff45807cdd52ed40dd1463f02d131c351e84387b09047353b5",
+          "chat_hash": "27557b201ca0a1bfab7cf0aea0b055a6c8323598c5151d288090c039ea66db4f",
+          "api_usage": {
+            "model": "qwen3.5-27b",
+            "response_count": 7,
+            "api_error_count": 0,
+            "reported": {
+              "input_token_count": 272889,
+              "cached_content_token_count": 0,
+              "output_token_count": 8882,
+              "thoughts_token_count": 195,
+              "total_token_count": 281771,
+              "duration_ms": 168588,
+              "ttft_ms": 55131
+            }
+          },
+          "audit_version": "qwen-file-v4",
+          "parent_stage": "round_002"
+        },
+        "selection_proof": {
+          "model": "qwen3.5-27b",
+          "edits": 1,
+          "before_hash": "b7356c6f4be4900ea4a0258032fe5838fb7485bda28b7cb9b7eced954b7c33d6",
+          "after_hash": "e3ebd671fe5e4cc9065beacb769effd57cb1adbb27085e65e92c81d200e31e9e",
+          "chat_hash": "1af7ac87e0b6ac18a3228d944c5f30550707aa9ead5d639a85554776aecaf37e",
+          "api_usage": {
+            "model": "qwen3.5-27b",
+            "response_count": 3,
+            "api_error_count": 0,
+            "reported": {
+              "input_token_count": 33473,
+              "cached_content_token_count": 0,
+              "output_token_count": 590,
+              "thoughts_token_count": 86,
+              "total_token_count": 34063,
+              "duration_ms": 21796,
+              "ttft_ms": 11598
+            }
+          },
+          "audit_version": "qwen-edit-v2"
+        }
+      },
+      "source_hash": "a230674c687b19ff45807cdd52ed40dd1463f02d131c351e84387b09047353b5",
+      "actual_rounds": 3,
+      "failed_rounds": 0,
+      "feedback_access": {
+        "successful_accesses": [
+          {
+            "stage": "round_001",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_001",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": 392,
+            "limit": 121
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_002",
+            "tool": "list_directory",
+            "path": "/work/checkpoints/round_001/paired_validation/cases",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/007.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/063.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/120.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/156.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/001.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/026.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/060.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_002",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_001/paired_validation/cases/087.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_002/paired_validation/cases/000.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_002/paired_validation/cases/001.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_002/paired_validation/cases/061.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_002/paired_validation/cases/151.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_002/paired_validation/cases/063.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_002/paired_validation/cases/120.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "round_003",
+            "tool": "read_file",
+            "path": "/work/checkpoints/round_002/paired_validation/cases/121.json",
+            "offset": null,
+            "limit": null
+          },
+          {
+            "stage": "selection",
+            "tool": "read_file",
+            "path": "/work/feedback.json",
+            "offset": null,
+            "limit": null
+          }
+        ],
+        "feedback_file_reads": 5,
+        "paired_case_file_reads": 15,
+        "limit": "Successful tool access is not proof of understanding or causal use."
+      },
+      "best_validated_round": 3,
+      "best_validated_strict": 0.5375,
+      "selection_gap_pp": 0.0,
+      "selection_diagnostic_only_not_operator_reselection": true
+    }
+  },
+  "checks": [
+    {
+      "condition": "student_direct",
+      "actual_rows_requests_usage_scores_journal_verified": 195
+    },
+    {
+      "condition": "qwen_direct",
+      "actual_rows_requests_usage_scores_journal_verified": 195
+    },
+    {
+      "condition": "deepseek_direct",
+      "actual_rows_requests_usage_scores_journal_verified": 195
+    },
+    {
+      "condition": "qwen_scaffold",
+      "actual_rows_requests_usage_scores_journal_verified": 195
+    },
+    {
+      "condition": "deepseek_scaffold",
+      "actual_rows_requests_usage_scores_journal_verified": 195
+    },
+    {
+      "condition": "qwen27_direct",
+      "actual_rows_requests_usage_scores_journal_verified": 195
+    },
+    {
+      "condition": "qwen27_scaffold",
+      "actual_rows_requests_usage_scores_journal_verified": 195
+    }
+  ],
+  "no_hidden_evaluation": true,
+  "new_model_calls": 0,
+  "claim": "Adaptive validation/selection results; not independent test or multi-run stability evidence."
+}

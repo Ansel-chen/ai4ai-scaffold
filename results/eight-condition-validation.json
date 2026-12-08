@@ -1,0 +1,198 @@
+{
+  "experiment": "eight-condition 195-item validation screen",
+  "date": "2026-11-02",
+  "split": "validation (195 items; used for Builder feedback and selection)",
+  "n": 195,
+  "benchmark_n": {
+    "BigToM": 60,
+    "Hi-ToM": 60,
+    "MMToM-QA": 30,
+    "MuMA-ToM": 45
+  },
+  "conditions": [
+    {
+      "id": "student_direct",
+      "label": "2B direct",
+      "status": "completed",
+      "n": 195,
+      "content_macro": 0.401389,
+      "strict_macro": 0.401389,
+      "format_macro": 1.0,
+      "content_by_dataset": {
+        "BigToM": 0.566667,
+        "Hi-ToM": 0.35,
+        "MMToM-QA": 0.333333,
+        "MuMA-ToM": 0.355556
+      },
+      "student_calls": 195,
+      "no_student_call_questions": 0,
+      "output_limit_hits": 0,
+      "selected_round": null,
+      "builder_run": null,
+      "source_hash": null
+    },
+    {
+      "id": "qwen_direct",
+      "label": "9B direct",
+      "status": "completed",
+      "n": 195,
+      "content_macro": 0.566667,
+      "strict_macro": 0.523611,
+      "format_macro": 0.855556,
+      "content_by_dataset": {
+        "BigToM": 0.683333,
+        "Hi-ToM": 0.283333,
+        "MMToM-QA": 0.633333,
+        "MuMA-ToM": 0.666667
+      },
+      "student_calls": 195,
+      "no_student_call_questions": 0,
+      "output_limit_hits": 15,
+      "selected_round": null,
+      "builder_run": null,
+      "source_hash": null
+    },
+    {
+      "id": "qwen27_direct",
+      "label": "27B direct",
+      "status": "completed",
+      "n": 195,
+      "content_macro": 0.673611,
+      "strict_macro": 0.673611,
+      "format_macro": 0.983333,
+      "content_by_dataset": {
+        "BigToM": 0.85,
+        "Hi-ToM": 0.733333,
+        "MMToM-QA": 0.533333,
+        "MuMA-ToM": 0.577778
+      },
+      "student_calls": 195,
+      "no_student_call_questions": 0,
+      "output_limit_hits": 4,
+      "selected_round": null,
+      "builder_run": null,
+      "source_hash": null
+    },
+    {
+      "id": "deepseek_direct",
+      "label": "DeepSeek direct",
+      "status": "completed",
+      "n": 195,
+      "content_macro": 0.666667,
+      "strict_macro": 0.605556,
+      "format_macro": 0.922222,
+      "content_by_dataset": {
+        "BigToM": 0.783333,
+        "Hi-ToM": 0.75,
+        "MMToM-QA": 0.466667,
+        "MuMA-ToM": 0.666667
+      },
+      "student_calls": 195,
+      "no_student_call_questions": 0,
+      "output_limit_hits": 1,
+      "selected_round": null,
+      "builder_run": null,
+      "source_hash": null
+    },
+    {
+      "id": "self_scaffold",
+      "label": "2B self-builder -> 2B",
+      "status": "failed",
+      "error": "ValueError: Teacher must choose a round and explain why",
+      "actual_rounds": 3,
+      "failed_rounds": 3,
+      "unaccepted_raw_selection": {
+        "run": "000",
+        "reason": "Round 000 completed successfully with macro scores: strict=0.401, content=0.401, format=1.0. Rounds 001-003 failed."
+      }
+    },
+    {
+      "id": "qwen_scaffold",
+      "label": "9B scaffold -> 2B",
+      "status": "completed",
+      "n": 195,
+      "content_macro": 0.5,
+      "strict_macro": 0.5,
+      "format_macro": 1.0,
+      "content_by_dataset": {
+        "BigToM": 0.883333,
+        "Hi-ToM": 0.283333,
+        "MMToM-QA": 0.433333,
+        "MuMA-ToM": 0.4
+      },
+      "student_calls": 195,
+      "no_student_call_questions": 0,
+      "output_limit_hits": 50,
+      "selected_round": 3,
+      "builder_run": "private://New-AI4AI/runs/paired-validation-six-20261102-01-qwen",
+      "source_hash": "97cd51a558b4d6f2c5830007193ee81afcc6fa02134163657d144ca44ea6a95e"
+    },
+    {
+      "id": "qwen27_scaffold",
+      "label": "27B scaffold -> 2B",
+      "status": "completed",
+      "n": 195,
+      "content_macro": 0.5375,
+      "strict_macro": 0.5375,
+      "format_macro": 0.979167,
+      "content_by_dataset": {
+        "BigToM": 0.7,
+        "Hi-ToM": 0.416667,
+        "MMToM-QA": 0.633333,
+        "MuMA-ToM": 0.4
+      },
+      "student_calls": 185,
+      "no_student_call_questions": 10,
+      "output_limit_hits": 5,
+      "selected_round": 3,
+      "builder_run": "private://New-AI4AI/runs/paired-validation-qwen27-20261102-01-qwen_api",
+      "source_hash": "a230674c687b19ff45807cdd52ed40dd1463f02d131c351e84387b09047353b5"
+    },
+    {
+      "id": "deepseek_scaffold",
+      "label": "DeepSeek scaffold system",
+      "status": "completed",
+      "n": 195,
+      "content_macro": 0.927778,
+      "strict_macro": 0.927778,
+      "format_macro": 1.0,
+      "content_by_dataset": {
+        "BigToM": 1.0,
+        "Hi-ToM": 0.8,
+        "MMToM-QA": 1.0,
+        "MuMA-ToM": 0.911111
+      },
+      "student_calls": 1,
+      "no_student_call_questions": 194,
+      "output_limit_hits": 0,
+      "selected_round": 3,
+      "builder_run": "private://New-AI4AI/runs/paired-validation-six-20261102-01-deepseek",
+      "source_hash": "0b75ad5730a995fe3775df34d8773112143afc2597398b2ffda12c18554e1f1e"
+    }
+  ],
+  "paired_strict_changes": {
+    "qwen_scaffold": {
+      "still_correct": 54,
+      "rescued": 47,
+      "regressed": 27,
+      "both_wrong": 67,
+      "macro_delta_pp": 9.86
+    },
+    "qwen27_scaffold": {
+      "still_correct": 67,
+      "rescued": 37,
+      "regressed": 14,
+      "both_wrong": 77,
+      "macro_delta_pp": 13.61
+    },
+    "deepseek_scaffold": {
+      "still_correct": 72,
+      "rescued": 107,
+      "regressed": 9,
+      "both_wrong": 7,
+      "macro_delta_pp": 52.64
+    }
+  },
+  "claim": "Adaptive validation/selection results; not independent test or multi-run stability evidence.",
+  "source": "reports/2026-11-02-eight-condition-validation.md; reports/data/eight-validation-analysis.json"
+}

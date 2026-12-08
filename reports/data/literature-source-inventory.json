@@ -1,0 +1,100 @@
+[
+  {
+    "file": "private://组会/2026/10 15/.build/10 15.pdf",
+    "sha256": "33833c8ed0333f896324fff173e2f55abfcb984263c9a78af36f1b3a4703dc33",
+    "text_file": "private://New-AI4AI/reports/scaffold-methods-20261110/local-text/10 15__.build__10 15.pdf.txt",
+    "pages": 3
+  },
+  {
+    "file": "private://组会/2026/10 15/.build/fonts-adjustment/2026-10-15_组会_脚手架修订版.pdf",
+    "sha256": "1281d66012156bfe5f6ae1afe6ef520db482940a8f0a7436660e0448ead73746",
+    "text_file": "private://New-AI4AI/reports/scaffold-methods-20261110/local-text/10 15__.build__fonts-adjustment__2026-10-15_组会_脚手架修订版.pdf.txt",
+    "pages": 9
+  },
+  {
+    "file": "private://组会/2026/10 15/.build/revision2/2026-10-15_组会_NPO_GEPA与本地实验.pdf",
+    "sha256": "ecfd8ec5d688ab8b977a620fcd6edb9ba737a4cbf1a78aeb364de76c3e96a0d7",
+    "text_file": "private://New-AI4AI/reports/scaffold-methods-20261110/local-text/10 15__.build__revision2__2026-10-15_组会_NPO_GEPA与本地实验.pdf.txt",
+    "pages": 8
+  },
+  {
+    "file": "private://组会/2026/10 15/GEPA.pdf",
+    "sha256": "ab3a5139bac83f192ad67529368d77b84b0d807e95a8e4fd0daa8d45fd046bec",
+    "text_file": "private://New-AI4AI/reports/scaffold-methods-20261110/local-text/10 15__GEPA.pdf.txt",
+    "pages": 96
+  },
+  {
+    "file": "private://组会/2026/10 15/NPO.pdf",
+    "sha256": "7a683f7c673cef4b0195dba09abe9568ef09599e67128a1e477a1c181ec758a5",
+    "text_file": "private://New-AI4AI/reports/scaffold-methods-20261110/local-text/10 15__NPO.pdf.txt",
+    "pages": 22
+  },
+  {
+    "file": "private://组会/2026/10 15/完成版/2026-10-15_组会_NPO_GEPA与本地实验.pdf",
+    "sha256": "0b29609949c575d9a365dbdaa88d50b9a53324132c72c06c285941c04d990003",
+    "text_file": "private://New-AI4AI/reports/scaffold-methods-20261110/local-text/10 15__完成版__2026-10-15_组会_NPO_GEPA与本地实验.pdf.txt",
+    "pages": 14
+  },
+  {
+    "file": "private://组会/2026/10 15/完成版/2026-10-15_组会_字体调整版.pdf",
+    "sha256": "e12101438e10141d761fc8a0ec4d93a81b4b89b38b592feff5c1d6364e74677a",
+    "text_file": "private://New-AI4AI/reports/scaffold-methods-20261110/local-text/10 15__完成版__2026-10-15_组会_字体调整版.pdf.txt",
+    "pages": 9
+  },
+  {
+    "file": "private://组会/2026/10 15/完成版/2026-10-15_组会_简明想法版.pdf",
+    "sha256": "07fadd9ca839580ee25acba7e00ec231dc1848c009bccc3d01cdd8077930362a",
+    "text_file": "private://New-AI4AI/reports/scaffold-methods-20261110/local-text/10 15__完成版__2026-10-15_组会_简明想法版.pdf.txt",
+    "pages": 8
+  },
+  {
+    "file": "private://组会/2026/10 15/完成版/2026-10-15_组会_脚手架修订版.pdf",
+    "sha256": "26c2211e6eca6a46294e8c0ee2ac8a1f83364a931a461409db5ad33307efa2bb",
+    "text_file": "private://New-AI4AI/reports/scaffold-methods-20261110/local-text/10 15__完成版__2026-10-15_组会_脚手架修订版.pdf.txt",
+    "pages": 8
+  },
+  {
+    "file": "private://组会/2026/10 29/2609.38143v2.pdf",
+    "sha256": "12bc2cab29bde4cef6abe44ba70afa461c1005b4a7ec6e8f31c9b73b92100174",
+    "text_file": "private://New-AI4AI/reports/scaffold-methods-20261110/local-text/10 29__2609.38143v2.pdf.txt",
+    "pages": 22
+  },
+  {
+    "file": "private://组会/2026/10 29/2610.11231v1.pdf",
+    "sha256": "9be97507451820ece41e1df1de09ac66bf522b06eab115040798a7883698ed65",
+    "text_file": "private://New-AI4AI/reports/scaffold-methods-20261110/local-text/10 29__2610.11231v1.pdf.txt",
+    "pages": 58
+  },
+  {
+    "file": "private://组会/2026/10 8/2605.27721v1.pdf",
+    "sha256": "6950727cc8526a3223da3b051ce415178759554f04d61da6c44348c88447a467",
+    "text_file": "private://New-AI4AI/reports/scaffold-methods-20261110/local-text/10 8__2605.27721v1.pdf.txt",
+    "pages": 19
+  },
+  {
+    "file": "private://组会/2026/9 17/2608.12307v1.pdf",
+    "sha256": "69f852cecf564599328118aa5419f94a118c893f770d7d58e3467f0cba4fcdcd",
+    "text_file": "private://New-AI4AI/reports/scaffold-methods-20261110/local-text/9 17__2608.12307v1.pdf.txt",
+    "pages": 23
+  },
+  {
+    "file": "private://组会/2026/10 15/10 15.odp",
+    "sha256": "029261de7db469936d4ecb6257fe01de3578417277c7842c197ffe16a431f25f",
+    "text_file": "private://New-AI4AI/reports/scaffold-methods-20261110/local-text/10 15__10 15.odp.txt"
+  },
+  {
+    "file": "private://组会/2026/10 22/10 22.odp",
+    "sha256": "7d4f951b08c369daf3aba14c59ec4759bf1bfc1a09924c871c809e01bda12049",
+    "text_file": "private://New-AI4AI/reports/scaffold-methods-20261110/local-text/10 22__10 22.odp.txt"
+  },
+  {
+    "file": "private://组会/2026/10 29/10 29.odp",
+    "sha256": "68e339d44698f3831bd4f25ad19012557966820aff0bc0c7b8335926a5caec9d",
+    "text_file": "private://New-AI4AI/reports/scaffold-methods-20261110/local-text/10 29__10 29.odp.txt"
+  },
+  {
+    "file": "private://组会/2026/9 17/Recuris_AI4AI_group_meeting_minimal_v10.odp",
+    "sha256": "b16d6583e1edfe9e39aa2f6a8cf1ff901847bf2077f6f16ee52a985393db4f64",
+    "text_file": "private://New-AI4AI/reports/scaffold-methods-20261110/local-text/9 17__Recuris_AI4AI_group_meeting_minimal_v10.odp.txt"
+  }
+]

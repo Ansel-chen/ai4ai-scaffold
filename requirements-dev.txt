@@ -1,0 +1,4 @@
+# Tests and figure regeneration; not needed for a model run.
+-r requirements.txt
+pytest>=8.0
+matplotlib>=3.7

@@ -1,0 +1,377 @@
+{
+  "experiment": "frozen seven-condition development test",
+  "run": "frozen-test-resume-20261110-01",
+  "date": "2026-11-10 (Asia/Shanghai)",
+  "split": "development-test (called 'hidden' in the harness)",
+  "n": 3705,
+  "benchmark_n": {
+    "BigToM": 1140,
+    "Hi-ToM": 1140,
+    "MMToM-QA": 570,
+    "MuMA-ToM": 855
+  },
+  "primary_metric": "Content macro: unweighted mean of four benchmark accuracies",
+  "secondary_metrics": [
+    "Strict macro",
+    "Format macro",
+    "paired rescued/regressed counts",
+    "Student calls",
+    "output-limit hits"
+  ],
+  "conditions": [
+    {
+      "id": "student_direct",
+      "label": "2B direct (Vanilla)",
+      "builder": "none",
+      "answerer": "Qwen3.5-2B",
+      "selected_round": null,
+      "n": 3705,
+      "content_macro": 0.467398,
+      "strict_macro": 0.467398,
+      "format_macro": 1.0,
+      "content_by_dataset": {
+        "BigToM": 0.6693,
+        "Hi-ToM": 0.4553,
+        "MMToM-QA": 0.4035,
+        "MuMA-ToM": 0.3415
+      },
+      "student_calls": 3705,
+      "no_student_call_questions": 0,
+      "no_student_call_fraction": 0.0,
+      "output_limit_hits": 0,
+      "output_limit_hits_by_dataset": {},
+      "candidate_execution_error_rows": 0,
+      "predictions_sha256": "ba8cd6946f635b094f6c6804df6f07f8a4047f8e571b7dabfda97edc90e02dcb"
+    },
+    {
+      "id": "qwen_direct",
+      "label": "9B direct",
+      "builder": "none",
+      "answerer": "Qwen3.5-9B-AWQ",
+      "selected_round": null,
+      "n": 3705,
+      "content_macro": 0.60826,
+      "strict_macro": 0.557529,
+      "format_macro": 0.855921,
+      "content_by_dataset": {
+        "BigToM": 0.7667,
+        "Hi-ToM": 0.4307,
+        "MMToM-QA": 0.5351,
+        "MuMA-ToM": 0.7006
+      },
+      "student_calls": 3705,
+      "no_student_call_questions": 0,
+      "no_student_call_fraction": 0.0,
+      "output_limit_hits": 217,
+      "output_limit_hits_by_dataset": {
+        "Hi-ToM": 175,
+        "MMToM-QA": 11,
+        "MuMA-ToM": 31
+      },
+      "candidate_execution_error_rows": 0,
+      "predictions_sha256": "7496f47e222e27cb2e1964ed46d47a263f62e678381b33f43a559866832caee1"
+    },
+    {
+      "id": "qwen27_direct",
+      "label": "27B direct",
+      "builder": "none",
+      "answerer": "qwen3.5-27b (API)",
+      "selected_round": null,
+      "n": 3705,
+      "content_macro": 0.685088,
+      "strict_macro": 0.684649,
+      "format_macro": 0.978728,
+      "content_by_dataset": {
+        "BigToM": 0.9158,
+        "Hi-ToM": 0.6825,
+        "MMToM-QA": 0.5351,
+        "MuMA-ToM": 0.607
+      },
+      "student_calls": 3705,
+      "no_student_call_questions": 0,
+      "no_student_call_fraction": 0.0,
+      "output_limit_hits": 97,
+      "output_limit_hits_by_dataset": {
+        "Hi-ToM": 97
+      },
+      "candidate_execution_error_rows": 0,
+      "predictions_sha256": "5adf6dbb6b9c4ddd980d8163c1110e69b825b5a6b8f821b9486465816fbde7ab"
+    },
+    {
+      "id": "deepseek_direct",
+      "label": "DeepSeek direct",
+      "builder": "none",
+      "answerer": "deepseek-flash (API)",
+      "selected_round": null,
+      "n": 3705,
+      "content_macro": 0.689401,
+      "strict_macro": 0.640863,
+      "format_macro": 0.932602,
+      "content_by_dataset": {
+        "BigToM": 0.8368,
+        "Hi-ToM": 0.7623,
+        "MMToM-QA": 0.4579,
+        "MuMA-ToM": 0.7006
+      },
+      "student_calls": 3705,
+      "no_student_call_questions": 0,
+      "no_student_call_fraction": 0.0,
+      "output_limit_hits": 0,
+      "output_limit_hits_by_dataset": {},
+      "candidate_execution_error_rows": 0,
+      "predictions_sha256": "204f0aa5a070458e4c0bdd559b9ad9b4bfd1e035f4c9b58eadd76972403af70b"
+    },
+    {
+      "id": "qwen_scaffold",
+      "label": "9B scaffold -> 2B",
+      "builder": "qwen9b",
+      "answerer": "Qwen3.5-2B",
+      "selected_round": 3,
+      "n": 3705,
+      "content_macro": 0.487208,
+      "strict_macro": 0.487208,
+      "format_macro": 0.997588,
+      "content_by_dataset": {
+        "BigToM": 0.8158,
+        "Hi-ToM": 0.3044,
+        "MMToM-QA": 0.4123,
+        "MuMA-ToM": 0.4164
+      },
+      "student_calls": 3705,
+      "no_student_call_questions": 0,
+      "no_student_call_fraction": 0.0,
+      "output_limit_hits": 828,
+      "output_limit_hits_by_dataset": {
+        "BigToM": 21,
+        "Hi-ToM": 378,
+        "MMToM-QA": 168,
+        "MuMA-ToM": 261
+      },
+      "candidate_execution_error_rows": 11,
+      "predictions_sha256": "7f23ff893c62ea6697448c22bfd617b008428774af51182ac3b76c930f778ee2"
+    },
+    {
+      "id": "qwen27_scaffold",
+      "label": "27B scaffold -> 2B",
+      "builder": "qwen27",
+      "answerer": "Qwen3.5-2B",
+      "selected_round": 3,
+      "n": 3705,
+      "content_macro": 0.516374,
+      "strict_macro": 0.516155,
+      "format_macro": 0.981579,
+      "content_by_dataset": {
+        "BigToM": 0.6605,
+        "Hi-ToM": 0.4553,
+        "MMToM-QA": 0.5368,
+        "MuMA-ToM": 0.4129
+      },
+      "student_calls": 3475,
+      "no_student_call_questions": 230,
+      "no_student_call_fraction": 0.062078,
+      "output_limit_hits": 84,
+      "output_limit_hits_by_dataset": {
+        "Hi-ToM": 84
+      },
+      "candidate_execution_error_rows": 0,
+      "predictions_sha256": "f4878f9101ad3e013cad9ca4a59e25ee90cf62aa5c1c038242e6d8efca94e4a1"
+    },
+    {
+      "id": "deepseek_scaffold",
+      "label": "DeepSeek scaffold system",
+      "builder": "deepseek",
+      "answerer": "Qwen3.5-2B",
+      "selected_round": 3,
+      "n": 3705,
+      "content_macro": 0.862865,
+      "strict_macro": 0.862865,
+      "format_macro": 1.0,
+      "content_by_dataset": {
+        "BigToM": 0.8737,
+        "Hi-ToM": 0.8456,
+        "MMToM-QA": 0.8912,
+        "MuMA-ToM": 0.8409
+      },
+      "student_calls": 228,
+      "no_student_call_questions": 3477,
+      "no_student_call_fraction": 0.938462,
+      "output_limit_hits": 0,
+      "output_limit_hits_by_dataset": {},
+      "candidate_execution_error_rows": 0,
+      "predictions_sha256": "be8c8341a05c8f4f23dd37b6e1d6792392c7da140794edf840d637a983c572d9"
+    }
+  ],
+  "paired_vs_2b_direct": [
+    {
+      "candidate": "qwen_scaffold",
+      "baseline": "student_direct",
+      "metric": "Content",
+      "counts": {
+        "rescued": 697,
+        "regressed": 633,
+        "preserved_correct": 1171,
+        "both_wrong": 1204
+      },
+      "by_dataset": {
+        "BigToM": {
+          "rescued": 273,
+          "regressed": 106,
+          "preserved_correct": 657,
+          "both_wrong": 104
+        },
+        "Hi-ToM": {
+          "rescued": 141,
+          "regressed": 313,
+          "preserved_correct": 206,
+          "both_wrong": 480
+        },
+        "MMToM-QA": {
+          "rescued": 125,
+          "both_wrong": 215,
+          "preserved_correct": 110,
+          "regressed": 120
+        },
+        "MuMA-ToM": {
+          "regressed": 94,
+          "both_wrong": 405,
+          "preserved_correct": 198,
+          "rescued": 158
+        }
+      },
+      "macro_delta_pp": 1.980994,
+      "macro_ci95_pp": [
+        -0.206055,
+        4.153235
+      ],
+      "bootstrap": {
+        "reps": 20000,
+        "seed": 311103,
+        "method": "paired source.group_id cluster within dataset, equal macro, percentile pointwise95%, exploratory, no multiplicity correction"
+      }
+    },
+    {
+      "candidate": "qwen27_scaffold",
+      "baseline": "student_direct",
+      "metric": "Content",
+      "counts": {
+        "both_wrong": 1384,
+        "preserved_correct": 1414,
+        "rescued": 517,
+        "regressed": 390
+      },
+      "by_dataset": {
+        "BigToM": {
+          "both_wrong": 255,
+          "preserved_correct": 631,
+          "rescued": 122,
+          "regressed": 132
+        },
+        "Hi-ToM": {
+          "rescued": 190,
+          "preserved_correct": 329,
+          "regressed": 190,
+          "both_wrong": 431
+        },
+        "MMToM-QA": {
+          "both_wrong": 228,
+          "preserved_correct": 194,
+          "rescued": 112,
+          "regressed": 36
+        },
+        "MuMA-ToM": {
+          "preserved_correct": 260,
+          "both_wrong": 470,
+          "regressed": 32,
+          "rescued": 93
+        }
+      },
+      "macro_delta_pp": 4.897661,
+      "macro_ci95_pp": [
+        3.219445,
+        6.643992
+      ],
+      "bootstrap": {
+        "reps": 20000,
+        "seed": 311103,
+        "method": "paired source.group_id cluster within dataset, equal macro, percentile pointwise95%, exploratory, no multiplicity correction"
+      }
+    },
+    {
+      "candidate": "deepseek_scaffold",
+      "baseline": "student_direct",
+      "metric": "Content",
+      "counts": {
+        "rescued": 1584,
+        "preserved_correct": 1603,
+        "regressed": 201,
+        "both_wrong": 317
+      },
+      "by_dataset": {
+        "BigToM": {
+          "rescued": 307,
+          "preserved_correct": 689,
+          "regressed": 74,
+          "both_wrong": 70
+        },
+        "Hi-ToM": {
+          "rescued": 518,
+          "preserved_correct": 446,
+          "both_wrong": 103,
+          "regressed": 73
+        },
+        "MMToM-QA": {
+          "rescued": 287,
+          "preserved_correct": 221,
+          "both_wrong": 53,
+          "regressed": 9
+        },
+        "MuMA-ToM": {
+          "preserved_correct": 247,
+          "rescued": 472,
+          "regressed": 45,
+          "both_wrong": 91
+        }
+      },
+      "macro_delta_pp": 39.546784,
+      "macro_ci95_pp": [
+        37.344486,
+        41.757721
+      ],
+      "bootstrap": {
+        "reps": 20000,
+        "seed": 311103,
+        "method": "paired source.group_id cluster within dataset, equal macro, percentile pointwise95%, exploratory, no multiplicity correction"
+      }
+    }
+  ],
+  "direct_27b_vs_deepseek": {
+    "content": {
+      "macro_delta_pp": -0.431287,
+      "macro_ci95_pp": [
+        -2.07713,
+        1.218893
+      ],
+      "counts": {
+        "preserved_correct": 2286,
+        "both_wrong": 662,
+        "rescued": 360,
+        "regressed": 397
+      }
+    },
+    "strict": {
+      "macro_delta_pp": 4.378655,
+      "macro_ci95_pp": [
+        2.804334,
+        5.974895
+      ],
+      "counts": {
+        "preserved_correct": 2141,
+        "both_wrong": 722,
+        "rescued": 503,
+        "regressed": 339
+      }
+    }
+  },
+  "claim": "Observed development-test set, single Builder per model, no test feedback to candidates",
+  "source": "reports/2026-11-10-frozen-seven-condition-test.md; reports/data/final-seven-analysis.json"
+}

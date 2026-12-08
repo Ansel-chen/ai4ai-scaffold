@@ -1,0 +1,228 @@
+{
+  "audit_version": "1.0",
+  "run_id": "gepa-code-qwen27-s261201-finaldev-resume4-20261203",
+  "run_status": "completed",
+  "source_search_run": "local_tom/runs/gepa-code-qwen27-s261201-resume3-20261201",
+  "selected_candidate_sha256": "f59bb28a065287cc56613313953676f839ad68efb7de14987b6720496329fe59",
+  "candidate_source_path": "private://GEPA/local_tom/runs/gepa-code-qwen27-s261201-finaldev-resume4-20261203/candidate-sources/f59bb28a065287cc56613313953676f839ad68efb7de14987b6720496329fe59.py",
+  "candidate_source_sha256": "f59bb28a065287cc56613313953676f839ad68efb7de14987b6720496329fe59",
+  "evaluation_scope": "Known final-development pool; not a blind holdout.",
+  "checks": {
+    "completed_status_and_counts": true,
+    "all_finaldev_ids_scored_once": true,
+    "sequence_and_dataset_counts_match": true,
+    "one_student_attempt_per_item": true,
+    "single_candidate_source_hash": true,
+    "predictions_match_journal": true,
+    "all_linked_call_records_exist": true,
+    "raw_student_responses_match_records": true,
+    "interrupted_calls_preserved_as_failed_records": true,
+    "recomputed_metrics_match_summary": true,
+    "summary_requests_caps_and_errors_match": true,
+    "only_three_interruption_zero_rows": true
+  },
+  "all_checks_passed": true,
+  "failed_checks": [],
+  "item_accounting": {
+    "expected_items": 3705,
+    "journal_rows": 3705,
+    "prediction_rows": 3705,
+    "unique_item_ids": 3705,
+    "dataset_counts": {
+      "BigToM": 1140,
+      "Hi-ToM": 1140,
+      "MMToM-QA": 570,
+      "MuMA-ToM": 855
+    },
+    "student_request_attempts": 3705,
+    "completed_student_responses": 3702,
+    "interrupted_zero_score_rows": 3,
+    "reflector_requests": 0
+  },
+  "call_records": {
+    "status_counts": {
+      "completed": 3702,
+      "failed": 3
+    },
+    "records_by_run": {
+      "gepa-code-qwen27-s261201-finaldev-20261201": 1847,
+      "gepa-code-qwen27-s261201-finaldev-resume2-20261202": 1176,
+      "gepa-code-qwen27-s261201-finaldev-resume3-20261202": 262,
+      "gepa-code-qwen27-s261201-finaldev-resume4-20261203": 420
+    },
+    "all_linked_records_exist": true,
+    "missing_record_item_ids": [],
+    "completed_raw_responses_match_journal": true,
+    "raw_response_mismatch_item_ids": [],
+    "models": {
+      "Qwen/Qwen3.5-2B": 3702
+    },
+    "request_temperature_and_max_tokens": {
+      "(0, 4096)": 3702
+    },
+    "one_attempt_per_item": true
+  },
+  "interruptions": [
+    {
+      "sequence": 1847,
+      "item_id": "hitom-0741",
+      "source_run": "gepa-code-qwen27-s261201-finaldev-20261201",
+      "source_run_status": "interrupted_by_user",
+      "call_record_status": "failed",
+      "response_retained": false,
+      "zero_score_retained": true,
+      "row_note": "Student response was interrupted by the user's pause; retained as a zero-score item and not retried."
+    },
+    {
+      "sequence": 3023,
+      "item_id": "muma-tom-4034-4",
+      "source_run": "gepa-code-qwen27-s261201-finaldev-resume2-20261202",
+      "source_run_status": "interrupted_by_runtime",
+      "call_record_status": "failed",
+      "response_retained": false,
+      "zero_score_retained": true,
+      "row_note": "Student response was interrupted by the user's pause; retained as a zero-score item and not retried."
+    },
+    {
+      "sequence": 3285,
+      "item_id": "muma-tom-4452-4",
+      "source_run": "gepa-code-qwen27-s261201-finaldev-resume3-20261202",
+      "source_run_status": "interrupted_by_user",
+      "call_record_status": "failed",
+      "response_retained": false,
+      "zero_score_retained": true,
+      "row_note": "Student response was interrupted by the user's pause; retained as a zero-score item and not retried."
+    }
+  ],
+  "chain": [
+    {
+      "run_id": "gepa-code-qwen27-s261201-finaldev-resume4-20261203",
+      "status": "completed",
+      "scored": 3705,
+      "student_requests_recorded_in_status": 3705,
+      "completed_responses_recorded_in_status": 3702,
+      "local_student_call_files": 420,
+      "finished_at_utc": "2026-12-02T19:16:38.874399+00:00"
+    },
+    {
+      "run_id": "gepa-code-qwen27-s261201-finaldev-resume3-20261202",
+      "status": "interrupted_by_user",
+      "scored": 3284,
+      "student_requests_recorded_in_status": 3285,
+      "completed_responses_recorded_in_status": 3282,
+      "local_student_call_files": 262,
+      "finished_at_utc": "2026-12-02T14:11:06.390667+00:00"
+    },
+    {
+      "run_id": "gepa-code-qwen27-s261201-finaldev-resume2-20261202",
+      "status": "interrupted_by_runtime",
+      "scored": 3022,
+      "student_requests_recorded_in_status": 3022,
+      "completed_responses_recorded_in_status": 1846,
+      "local_student_call_files": 1176,
+      "finished_at_utc": "2026-12-02T11:53:22.877147+00:00"
+    },
+    {
+      "run_id": "gepa-code-qwen27-s261201-finaldev-20261201",
+      "status": "interrupted_by_user",
+      "scored": 1846,
+      "student_requests_recorded_in_status": 1847,
+      "completed_responses_recorded_in_status": 1846,
+      "local_student_call_files": 1847,
+      "finished_at_utc": "2026-12-01T12:44:43.410258+00:00"
+    }
+  ],
+  "metrics": {
+    "per_dataset": {
+      "BigToM": {
+        "n": 1140,
+        "content_correct_n": 785,
+        "content_correct_rate": 0.6885964912280702,
+        "strict_correct_n": 785,
+        "strict_correct_rate": 0.6885964912280702,
+        "format_ok_n": 1131,
+        "format_ok_rate": 0.9921052631578947,
+        "answer_source_verified_n": 1132,
+        "answer_source_verified_rate": 0.9929824561403509,
+        "output_limit_hit_n": 7,
+        "output_limit_hit_rate": 0.0061403508771929825
+      },
+      "Hi-ToM": {
+        "n": 1140,
+        "content_correct_n": 398,
+        "content_correct_rate": 0.34912280701754383,
+        "strict_correct_n": 394,
+        "strict_correct_rate": 0.3456140350877193,
+        "format_ok_n": 749,
+        "format_ok_rate": 0.6570175438596492,
+        "answer_source_verified_n": 761,
+        "answer_source_verified_rate": 0.6675438596491228,
+        "output_limit_hit_n": 352,
+        "output_limit_hit_rate": 0.3087719298245614
+      },
+      "MMToM-QA": {
+        "n": 570,
+        "content_correct_n": 246,
+        "content_correct_rate": 0.43157894736842106,
+        "strict_correct_n": 246,
+        "strict_correct_rate": 0.43157894736842106,
+        "format_ok_n": 522,
+        "format_ok_rate": 0.9157894736842105,
+        "answer_source_verified_n": 523,
+        "answer_source_verified_rate": 0.9175438596491228,
+        "output_limit_hit_n": 49,
+        "output_limit_hit_rate": 0.08596491228070176
+      },
+      "MuMA-ToM": {
+        "n": 855,
+        "content_correct_n": 331,
+        "content_correct_rate": 0.3871345029239766,
+        "strict_correct_n": 326,
+        "strict_correct_rate": 0.38128654970760234,
+        "format_ok_n": 590,
+        "format_ok_rate": 0.6900584795321637,
+        "answer_source_verified_n": 613,
+        "answer_source_verified_rate": 0.7169590643274854,
+        "output_limit_hit_n": 262,
+        "output_limit_hit_rate": 0.3064327485380117
+      }
+    },
+    "macro_average_across_four_datasets": {
+      "content_correct": 0.4641081871345029,
+      "strict_correct": 0.4617690058479532,
+      "format_ok": 0.8137426900584795,
+      "answer_source_verified": 0.8237573099415204
+    },
+    "weighted_overall": {
+      "content_correct": 0.4750337381916329,
+      "strict_correct": 0.47260458839406205,
+      "format_ok": 0.807557354925776,
+      "answer_source_verified": 0.8175438596491228
+    },
+    "totals": {
+      "content_correct": 1760,
+      "strict_correct": 1751,
+      "format_ok": 2992,
+      "answer_source_verified": 3029,
+      "output_limit_hits": 670,
+      "runtime_error_rows": 3
+    },
+    "completed_response_output_cap_analysis": {
+      "capped_n": 670,
+      "capped_content_correct_n": 9,
+      "capped_content_accuracy": 0.013432835820895522,
+      "uncapped_completed_n": 3032,
+      "uncapped_content_correct_n": 1751,
+      "uncapped_completed_content_accuracy": 0.5775065963060686,
+      "interpretation": "Descriptive association only; output truncation may correlate with task and response length."
+    }
+  },
+  "summary_file_sha256": "4b6baccc2a44c7474490411d2c026a34229a61ca0422bc92ae5ca1502880fb95",
+  "evaluation_journal_sha256": "ae234c8e612da1631f2a54d18a20ec163f4cfc21323ac80b4a094f35ac3f53ca",
+  "predictions_artifact_sha256": "3aa7db931466cfb03172235c72b4438419684361c6228d840d487c3248e10d69",
+  "audit_limitations": [
+    "One interrupted request in resume2 is represented by a synthetic zero-score row whose runtime_error text says user pause, while the source run status is interrupted_by_runtime. The score and denominator treatment are unaffected; run-level status is used for provenance.",
+    "The evaluation is on known development data, not a blind test.",
+    "The final-development run did not include a matched Vanilla baseline."
+  ]
+}

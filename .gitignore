@@ -1,0 +1,24 @@
+# Raw artifacts and local state
+runs/
+*.log
+.gpu.lock
+
+# Secrets
+.env
+.env.*
+!.env.example
+
+# Model weights
+models/*
+!models/README.md
+
+# Withheld test split / rebuilt data
+data/v3/hidden.jsonl
+data/rebuilt-*/
+data/rebuilt-*
+
+# Caches
+__pycache__/
+*.pyc
+.pytest_cache/
+.DS_Store

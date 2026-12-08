@@ -1,0 +1,556 @@
+{
+  "created_at": "2026-11-30T10:29:52.566426+00:00",
+  "status": "passed",
+  "scope": "Offline audit only; no model/API calls. Recomputed from frozen scorer and lossless raw Student responses.",
+  "source_campaign_manifest_sha256": "a07e6c75da936c1efdb3bb363c326769825cd3dd732b4f7215555b1426fb8cd8",
+  "searches": {
+    "gepa-qwen27-s261201": {
+      "run_id": "gepa-qwen27-s261201",
+      "metric_calls_recomputed": 540,
+      "unique_scored_call_refs": 540,
+      "full_validation_candidates_recomputed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8
+      ],
+      "full_validation_candidate_count": 9,
+      "full_validation_completion_metric_calls": {
+        "0": 48,
+        "1": 102,
+        "2": 162,
+        "3": 216,
+        "4": 288,
+        "5": 363,
+        "6": 423,
+        "7": 477,
+        "8": 531
+      },
+      "selected_validation_content": 0.5,
+      "selected_candidate_idx": 8,
+      "student_output_limit_hits": 5
+    },
+    "gepa-qwen27-s261202": {
+      "run_id": "gepa-qwen27-s261202",
+      "metric_calls_recomputed": 456,
+      "unique_scored_call_refs": 456,
+      "full_validation_candidates_recomputed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "full_validation_candidate_count": 7,
+      "full_validation_completion_metric_calls": {
+        "0": 48,
+        "1": 102,
+        "2": 186,
+        "3": 246,
+        "4": 312,
+        "5": 390,
+        "6": 456
+      },
+      "selected_validation_content": 0.4583333333333333,
+      "selected_candidate_idx": 2,
+      "student_output_limit_hits": 1
+    },
+    "gepa-qwen27-s261203": {
+      "run_id": "gepa-qwen27-s261203",
+      "metric_calls_recomputed": 354,
+      "unique_scored_call_refs": 354,
+      "full_validation_candidates_recomputed": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ],
+      "full_validation_candidate_count": 5,
+      "full_validation_completion_metric_calls": {
+        "0": 48,
+        "1": 108,
+        "2": 225,
+        "3": 285,
+        "4": 345
+      },
+      "selected_validation_content": 0.5208333333333334,
+      "selected_candidate_idx": 1,
+      "student_output_limit_hits": 2
+    },
+    "gepa-currentbest-qwen27-s261201-20261130": {
+      "run_id": "gepa-currentbest-qwen27-s261201-20261130",
+      "metric_calls_recomputed": 402,
+      "unique_scored_call_refs": 402,
+      "full_validation_candidates_recomputed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5
+      ],
+      "full_validation_candidate_count": 6,
+      "full_validation_completion_metric_calls": {
+        "0": 48,
+        "1": 120,
+        "2": 174,
+        "3": 246,
+        "4": 300,
+        "5": 366
+      },
+      "selected_validation_content": 0.5625,
+      "selected_candidate_idx": 2,
+      "student_output_limit_hits": 2
+    },
+    "gepa-currentbest-qwen27-s261202-20261130": {
+      "run_id": "gepa-currentbest-qwen27-s261202-20261130",
+      "metric_calls_recomputed": 498,
+      "unique_scored_call_refs": 498,
+      "full_validation_candidates_recomputed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7
+      ],
+      "full_validation_candidate_count": 8,
+      "full_validation_completion_metric_calls": {
+        "0": 48,
+        "1": 117,
+        "2": 171,
+        "3": 231,
+        "4": 291,
+        "5": 354,
+        "6": 444,
+        "7": 498
+      },
+      "selected_validation_content": 0.5208333333333334,
+      "selected_candidate_idx": 1,
+      "student_output_limit_hits": 0
+    },
+    "gepa-currentbest-qwen27-s261203-20261130": {
+      "run_id": "gepa-currentbest-qwen27-s261203-20261130",
+      "metric_calls_recomputed": 447,
+      "unique_scored_call_refs": 447,
+      "full_validation_candidates_recomputed": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6
+      ],
+      "full_validation_candidate_count": 7,
+      "full_validation_completion_metric_calls": {
+        "0": 48,
+        "1": 114,
+        "2": 171,
+        "3": 231,
+        "4": 288,
+        "5": 342,
+        "6": 402
+      },
+      "selected_validation_content": 0.5208333333333334,
+      "selected_candidate_idx": 3,
+      "student_output_limit_hits": 0
+    }
+  },
+  "development_evaluations": {
+    "gepa-seed-development": {
+      "run_id": "gepa-seed-development",
+      "n": 3705,
+      "macro": {
+        "content_correct": 0.4674707602339181,
+        "strict_correct": 0.4674707602339181,
+        "format_ok": 1.0
+      },
+      "per_dataset": {
+        "BigToM": {
+          "n": 1140,
+          "content_correct": 0.6728070175438596,
+          "strict_correct": 0.6728070175438596,
+          "format_ok": 1.0
+        },
+        "Hi-ToM": {
+          "n": 1140,
+          "content_correct": 0.45087719298245615,
+          "strict_correct": 0.45087719298245615,
+          "format_ok": 1.0
+        },
+        "MMToM-QA": {
+          "n": 570,
+          "content_correct": 0.3929824561403509,
+          "strict_correct": 0.3929824561403509,
+          "format_ok": 1.0
+        },
+        "MuMA-ToM": {
+          "n": 855,
+          "content_correct": 0.3532163742690059,
+          "strict_correct": 0.3532163742690059,
+          "format_ok": 1.0
+        }
+      },
+      "output_limit_hits": 0,
+      "source_summary_sha256": "4ba503db9b639da20e6dcafc3527d8235c4c6931f60383c9659e9bdcbd9b995e",
+      "raw_responses_recomputed": true
+    },
+    "gepa-qwen27-s261201-development": {
+      "run_id": "gepa-qwen27-s261201-development",
+      "n": 3705,
+      "macro": {
+        "content_correct": 0.45665204678362575,
+        "strict_correct": 0.45665204678362575,
+        "format_ok": 1.0
+      },
+      "per_dataset": {
+        "BigToM": {
+          "n": 1140,
+          "content_correct": 0.6605263157894737,
+          "strict_correct": 0.6605263157894737,
+          "format_ok": 1.0
+        },
+        "Hi-ToM": {
+          "n": 1140,
+          "content_correct": 0.38596491228070173,
+          "strict_correct": 0.38596491228070173,
+          "format_ok": 1.0
+        },
+        "MMToM-QA": {
+          "n": 570,
+          "content_correct": 0.3543859649122807,
+          "strict_correct": 0.3543859649122807,
+          "format_ok": 1.0
+        },
+        "MuMA-ToM": {
+          "n": 855,
+          "content_correct": 0.4257309941520468,
+          "strict_correct": 0.4257309941520468,
+          "format_ok": 1.0
+        }
+      },
+      "output_limit_hits": 0,
+      "source_summary_sha256": "3942e504463668c854a8f7f200e9b3e659990abe504d43f92ac17902ef56ceae",
+      "raw_responses_recomputed": true
+    },
+    "gepa-qwen27-s261202-development": {
+      "run_id": "gepa-qwen27-s261202-development",
+      "n": 3705,
+      "macro": {
+        "content_correct": 0.4828216374269006,
+        "strict_correct": 0.4828216374269006,
+        "format_ok": 1.0
+      },
+      "per_dataset": {
+        "BigToM": {
+          "n": 1140,
+          "content_correct": 0.6833333333333333,
+          "strict_correct": 0.6833333333333333,
+          "format_ok": 1.0
+        },
+        "Hi-ToM": {
+          "n": 1140,
+          "content_correct": 0.43859649122807015,
+          "strict_correct": 0.43859649122807015,
+          "format_ok": 1.0
+        },
+        "MMToM-QA": {
+          "n": 570,
+          "content_correct": 0.3719298245614035,
+          "strict_correct": 0.3719298245614035,
+          "format_ok": 1.0
+        },
+        "MuMA-ToM": {
+          "n": 855,
+          "content_correct": 0.43742690058479533,
+          "strict_correct": 0.43742690058479533,
+          "format_ok": 1.0
+        }
+      },
+      "output_limit_hits": 0,
+      "source_summary_sha256": "fc5cf7e13f1c1790b8afa48de70309539dcf91d4d7f53b2fc2129bbeb21bf4ef",
+      "raw_responses_recomputed": true
+    },
+    "gepa-qwen27-s261203-development": {
+      "run_id": "gepa-qwen27-s261203-development",
+      "n": 3705,
+      "macro": {
+        "content_correct": 0.48399122807017547,
+        "strict_correct": 0.48399122807017547,
+        "format_ok": 1.0
+      },
+      "per_dataset": {
+        "BigToM": {
+          "n": 1140,
+          "content_correct": 0.6570175438596492,
+          "strict_correct": 0.6570175438596492,
+          "format_ok": 1.0
+        },
+        "Hi-ToM": {
+          "n": 1140,
+          "content_correct": 0.41754385964912283,
+          "strict_correct": 0.41754385964912283,
+          "format_ok": 1.0
+        },
+        "MMToM-QA": {
+          "n": 570,
+          "content_correct": 0.43333333333333335,
+          "strict_correct": 0.43333333333333335,
+          "format_ok": 1.0
+        },
+        "MuMA-ToM": {
+          "n": 855,
+          "content_correct": 0.4280701754385965,
+          "strict_correct": 0.4280701754385965,
+          "format_ok": 1.0
+        }
+      },
+      "output_limit_hits": 0,
+      "source_summary_sha256": "45207279f5615c9ac5a4780c8882a764384537a3bcb54a2c9168c0cec4a7bb5a",
+      "raw_responses_recomputed": true
+    },
+    "gepa-currentbest-qwen27-s261201-development-20261130": {
+      "run_id": "gepa-currentbest-qwen27-s261201-development-20261130",
+      "n": 3705,
+      "macro": {
+        "content_correct": 0.4682748538011696,
+        "strict_correct": 0.4682748538011696,
+        "format_ok": 1.0
+      },
+      "per_dataset": {
+        "BigToM": {
+          "n": 1140,
+          "content_correct": 0.6728070175438596,
+          "strict_correct": 0.6728070175438596,
+          "format_ok": 1.0
+        },
+        "Hi-ToM": {
+          "n": 1140,
+          "content_correct": 0.4149122807017544,
+          "strict_correct": 0.4149122807017544,
+          "format_ok": 1.0
+        },
+        "MMToM-QA": {
+          "n": 570,
+          "content_correct": 0.38070175438596493,
+          "strict_correct": 0.38070175438596493,
+          "format_ok": 1.0
+        },
+        "MuMA-ToM": {
+          "n": 855,
+          "content_correct": 0.4046783625730994,
+          "strict_correct": 0.4046783625730994,
+          "format_ok": 1.0
+        }
+      },
+      "output_limit_hits": 0,
+      "source_summary_sha256": "a68b03bfe42668501dd057c39aaec1b72f2d19ab8b5690a266556eaa52458e30",
+      "raw_responses_recomputed": true
+    },
+    "gepa-currentbest-qwen27-s261202-development-20261130": {
+      "run_id": "gepa-currentbest-qwen27-s261202-development-20261130",
+      "n": 3705,
+      "macro": {
+        "content_correct": 0.46337719298245617,
+        "strict_correct": 0.46337719298245617,
+        "format_ok": 1.0
+      },
+      "per_dataset": {
+        "BigToM": {
+          "n": 1140,
+          "content_correct": 0.65,
+          "strict_correct": 0.65,
+          "format_ok": 1.0
+        },
+        "Hi-ToM": {
+          "n": 1140,
+          "content_correct": 0.38421052631578945,
+          "strict_correct": 0.38421052631578945,
+          "format_ok": 1.0
+        },
+        "MMToM-QA": {
+          "n": 570,
+          "content_correct": 0.387719298245614,
+          "strict_correct": 0.387719298245614,
+          "format_ok": 1.0
+        },
+        "MuMA-ToM": {
+          "n": 855,
+          "content_correct": 0.43157894736842106,
+          "strict_correct": 0.43157894736842106,
+          "format_ok": 1.0
+        }
+      },
+      "output_limit_hits": 0,
+      "source_summary_sha256": "d40b12a690f1f939d955dc40326b4c9ef77e458b032a07e185d7cde321cbac85",
+      "raw_responses_recomputed": true
+    },
+    "gepa-currentbest-qwen27-s261203-development-20261130": {
+      "run_id": "gepa-currentbest-qwen27-s261203-development-20261130",
+      "n": 3705,
+      "macro": {
+        "content_correct": 0.4749269005847953,
+        "strict_correct": 0.4749269005847953,
+        "format_ok": 0.9993421052631579
+      },
+      "per_dataset": {
+        "BigToM": {
+          "n": 1140,
+          "content_correct": 0.7052631578947368,
+          "strict_correct": 0.7052631578947368,
+          "format_ok": 1.0
+        },
+        "Hi-ToM": {
+          "n": 1140,
+          "content_correct": 0.37456140350877193,
+          "strict_correct": 0.37456140350877193,
+          "format_ok": 0.9973684210526316
+        },
+        "MMToM-QA": {
+          "n": 570,
+          "content_correct": 0.3894736842105263,
+          "strict_correct": 0.3894736842105263,
+          "format_ok": 1.0
+        },
+        "MuMA-ToM": {
+          "n": 855,
+          "content_correct": 0.4304093567251462,
+          "strict_correct": 0.4304093567251462,
+          "format_ok": 1.0
+        }
+      },
+      "output_limit_hits": 3,
+      "source_summary_sha256": "13db0fc7978723b6d28da62a96121dcb91f2c389c5bc77440ff17e336d1f7e2d",
+      "raw_responses_recomputed": true
+    },
+    "npo-qwen27-s261201-development": {
+      "run_id": "npo-qwen27-s261201-development",
+      "n": 3705,
+      "macro": {
+        "content_correct": 0.47763157894736846,
+        "strict_correct": 0.47763157894736846,
+        "format_ok": 0.9995614035087719
+      },
+      "per_dataset": {
+        "BigToM": {
+          "n": 1140,
+          "content_correct": 0.6622807017543859,
+          "strict_correct": 0.6622807017543859,
+          "format_ok": 1.0
+        },
+        "Hi-ToM": {
+          "n": 1140,
+          "content_correct": 0.4307017543859649,
+          "strict_correct": 0.4307017543859649,
+          "format_ok": 0.9982456140350877
+        },
+        "MMToM-QA": {
+          "n": 570,
+          "content_correct": 0.3824561403508772,
+          "strict_correct": 0.3824561403508772,
+          "format_ok": 1.0
+        },
+        "MuMA-ToM": {
+          "n": 855,
+          "content_correct": 0.43508771929824563,
+          "strict_correct": 0.43508771929824563,
+          "format_ok": 1.0
+        }
+      },
+      "output_limit_hits": 2,
+      "source_summary_sha256": "0df603c63e21c763b91fbc663ed95cafa027f2049a685fa6f44e774344ae412c",
+      "raw_responses_recomputed": true
+    },
+    "npo-qwen27-s261202-development": {
+      "run_id": "npo-qwen27-s261202-development",
+      "n": 3705,
+      "macro": {
+        "content_correct": 0.4902046783625731,
+        "strict_correct": 0.4902046783625731,
+        "format_ok": 1.0
+      },
+      "per_dataset": {
+        "BigToM": {
+          "n": 1140,
+          "content_correct": 0.6701754385964912,
+          "strict_correct": 0.6701754385964912,
+          "format_ok": 1.0
+        },
+        "Hi-ToM": {
+          "n": 1140,
+          "content_correct": 0.43157894736842106,
+          "strict_correct": 0.43157894736842106,
+          "format_ok": 1.0
+        },
+        "MMToM-QA": {
+          "n": 570,
+          "content_correct": 0.443859649122807,
+          "strict_correct": 0.443859649122807,
+          "format_ok": 1.0
+        },
+        "MuMA-ToM": {
+          "n": 855,
+          "content_correct": 0.4152046783625731,
+          "strict_correct": 0.4152046783625731,
+          "format_ok": 1.0
+        }
+      },
+      "output_limit_hits": 0,
+      "source_summary_sha256": "7efd72f9a60a78b901fab74a37f5f3997f81f41231a2b236dae3e8611b8385ff",
+      "raw_responses_recomputed": true
+    },
+    "npo-qwen27-s261203-development": {
+      "run_id": "npo-qwen27-s261203-development",
+      "n": 3705,
+      "macro": {
+        "content_correct": 0.47207602339181287,
+        "strict_correct": 0.47207602339181287,
+        "format_ok": 1.0
+      },
+      "per_dataset": {
+        "BigToM": {
+          "n": 1140,
+          "content_correct": 0.6754385964912281,
+          "strict_correct": 0.6754385964912281,
+          "format_ok": 1.0
+        },
+        "Hi-ToM": {
+          "n": 1140,
+          "content_correct": 0.4105263157894737,
+          "strict_correct": 0.4105263157894737,
+          "format_ok": 1.0
+        },
+        "MMToM-QA": {
+          "n": 570,
+          "content_correct": 0.4,
+          "strict_correct": 0.4,
+          "format_ok": 1.0
+        },
+        "MuMA-ToM": {
+          "n": 855,
+          "content_correct": 0.4023391812865497,
+          "strict_correct": 0.4023391812865497,
+          "format_ok": 1.0
+        }
+      },
+      "output_limit_hits": 0,
+      "source_summary_sha256": "cd48626bf3afdbe787fc316d097f24a86100ee581c75a323e8a1533f3ec67766",
+      "raw_responses_recomputed": true
+    }
+  },
+  "npo_search_audit_source": "private://GEPA/local_tom/runs/npo-tom-20261130/morning-audit.json",
+  "npo_search_audit_status": "existing independent raw-call/feedback/score audit completed",
+  "npo_search_audit_sha256": "3e173fd4810449e9b1a353b45838a6f0e25e739247d5c870510fcf3c2d1eaba9",
+  "cross_condition_final_development_id_alignment": true
+}

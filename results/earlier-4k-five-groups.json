@@ -1,0 +1,89 @@
+{
+  "experiment": "five-condition 4K-budget campaign",
+  "date": "2026-10-21/22",
+  "split": "development-test",
+  "n": 3705,
+  "conditions": [
+    {
+      "id": "student_direct",
+      "label": "2B direct",
+      "n": 3705,
+      "strict_macro": 0.464,
+      "content_macro": 0.464,
+      "format_macro": 1.0,
+      "output_limit_hits": 0,
+      "strict_by_dataset": {
+        "BigToM": 0.6649,
+        "Hi-ToM": 0.4518,
+        "MMToM-QA": 0.4,
+        "MuMA-ToM": 0.3392
+      }
+    },
+    {
+      "id": "qwen_direct",
+      "label": "9B direct",
+      "n": 3705,
+      "strict_macro": 0.5597,
+      "content_macro": 0.6098,
+      "format_macro": 0.8588,
+      "output_limit_hits": 205,
+      "strict_by_dataset": {
+        "BigToM": 0.607,
+        "Hi-ToM": 0.4202,
+        "MMToM-QA": 0.5228,
+        "MuMA-ToM": 0.6889
+      }
+    },
+    {
+      "id": "deepseek_direct",
+      "label": "DeepSeek direct",
+      "n": 3705,
+      "strict_macro": 0.6454,
+      "content_macro": 0.6853,
+      "format_macro": 0.9382,
+      "output_limit_hits": 2,
+      "strict_by_dataset": {
+        "BigToM": 0.8351,
+        "Hi-ToM": 0.6254,
+        "MMToM-QA": 0.4404,
+        "MuMA-ToM": 0.6807
+      }
+    },
+    {
+      "id": "qwen_scaffold",
+      "label": "9B scaffold -> 2B",
+      "n": 3705,
+      "strict_macro": 0.5034,
+      "content_macro": 0.5042,
+      "format_macro": 0.9298,
+      "output_limit_hits": 346,
+      "strict_by_dataset": {
+        "BigToM": 0.7553,
+        "Hi-ToM": 0.3746,
+        "MMToM-QA": 0.4895,
+        "MuMA-ToM": 0.3942
+      }
+    },
+    {
+      "id": "deepseek_scaffold",
+      "label": "DeepSeek scaffold system",
+      "n": 3705,
+      "strict_macro": 0.8649,
+      "content_macro": 0.8649,
+      "format_macro": 1.0,
+      "output_limit_hits": 0,
+      "strict_by_dataset": {
+        "BigToM": 0.8482,
+        "Hi-ToM": 0.7956,
+        "MMToM-QA": 0.9,
+        "MuMA-ToM": 0.9158
+      }
+    }
+  ],
+  "notes": [
+    "Both scaffold rows were selected on the 195-item validation set under the earlier 2K answer budget and then re-evaluated on 3705 items with 4K answers; they are fixed-source configuration diagnostics, not fresh 4K Builder replications.",
+    "The 9B and DeepSeek direct rows were measured in this campaign. The 2B row differs slightly from the final seven-condition run (46.40 vs 46.74) because of cross-batch execution differences.",
+    "DeepSeek scaffold used no Student call on 3394/3705 items; the score is a program-system score, not 2B capability."
+  ],
+  "source": "reports/2026-10-21-five-groups-4k.md"
+}

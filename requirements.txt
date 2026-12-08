@@ -1,0 +1,2 @@
+# Core harness dependency (plus the Python standard library).
+PyYAML>=6.0

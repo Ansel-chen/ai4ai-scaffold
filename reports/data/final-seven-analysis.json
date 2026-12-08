@@ -1,0 +1,950 @@
+{
+  "at": "2026-11-09T17:35:28.184657+00:00",
+  "status": "completed",
+  "run": "frozen-test-resume-20261110-01",
+  "inheritance": {
+    "source_run": "frozen-test-final-20261109-01",
+    "partial_condition": "qwen27_scaffold",
+    "completed_conditions_reused": [
+      "qwen27_direct",
+      "deepseek_direct",
+      "qwen_direct",
+      "student_direct",
+      "qwen_scaffold"
+    ],
+    "original_successes": 1759,
+    "recovery_successes": 0,
+    "new_successes": 1946,
+    "original_error_rows_preserved": 0,
+    "source_journal_and_success_prefix_verified": true,
+    "no_successful_id_repeated": true
+  },
+  "checks": {
+    "qwen27_direct": {
+      "n": 3705,
+      "actual_calls": 3705,
+      "no_call_questions": 0,
+      "caps_by_dataset": {
+        "Hi-ToM": 97
+      },
+      "candidate_execution_error_rows": 0,
+      "macro": {
+        "strict": 0.6846491228070176,
+        "content": 0.6850877192982456,
+        "format": 0.9787280701754386,
+        "raw_strict": 0.6846491228070176,
+        "raw_content": 0.6850877192982456,
+        "raw_format": 0.9787280701754386
+      },
+      "predictions_sha256": "5adf6dbb6b9c4ddd980d8163c1110e69b825b5a6b8f821b9486465816fbde7ab"
+    },
+    "deepseek_direct": {
+      "n": 3705,
+      "actual_calls": 3705,
+      "no_call_questions": 0,
+      "caps_by_dataset": {},
+      "candidate_execution_error_rows": 0,
+      "macro": {
+        "strict": 0.6408625730994152,
+        "content": 0.6894005847953216,
+        "format": 0.9326023391812865,
+        "raw_strict": 0.6408625730994152,
+        "raw_content": 0.6894005847953216,
+        "raw_format": 0.9326023391812865
+      },
+      "predictions_sha256": "204f0aa5a070458e4c0bdd559b9ad9b4bfd1e035f4c9b58eadd76972403af70b"
+    },
+    "qwen_direct": {
+      "n": 3705,
+      "actual_calls": 3705,
+      "no_call_questions": 0,
+      "caps_by_dataset": {
+        "Hi-ToM": 175,
+        "MMToM-QA": 11,
+        "MuMA-ToM": 31
+      },
+      "candidate_execution_error_rows": 0,
+      "macro": {
+        "strict": 0.5575292397660818,
+        "content": 0.6082602339181287,
+        "format": 0.8559210526315789,
+        "raw_strict": 0.5575292397660818,
+        "raw_content": 0.6082602339181287,
+        "raw_format": 0.8559210526315789
+      },
+      "predictions_sha256": "7496f47e222e27cb2e1964ed46d47a263f62e678381b33f43a559866832caee1"
+    },
+    "student_direct": {
+      "n": 3705,
+      "actual_calls": 3705,
+      "no_call_questions": 0,
+      "caps_by_dataset": {},
+      "candidate_execution_error_rows": 0,
+      "macro": {
+        "strict": 0.4673976608187134,
+        "content": 0.4673976608187134,
+        "format": 1.0,
+        "raw_strict": 0.4673976608187134,
+        "raw_content": 0.4673976608187134,
+        "raw_format": 1.0
+      },
+      "predictions_sha256": "ba8cd6946f635b094f6c6804df6f07f8a4047f8e571b7dabfda97edc90e02dcb"
+    },
+    "qwen_scaffold": {
+      "n": 3705,
+      "actual_calls": 3705,
+      "no_call_questions": 0,
+      "caps_by_dataset": {
+        "BigToM": 21,
+        "Hi-ToM": 378,
+        "MMToM-QA": 168,
+        "MuMA-ToM": 261
+      },
+      "candidate_execution_error_rows": 11,
+      "macro": {
+        "strict": 0.48720760233918126,
+        "content": 0.48720760233918126,
+        "format": 0.9975877192982456,
+        "raw_strict": 0.41710526315789476,
+        "raw_content": 0.41710526315789476,
+        "raw_format": 0.7625
+      },
+      "predictions_sha256": "7f23ff893c62ea6697448c22bfd617b008428774af51182ac3b76c930f778ee2"
+    },
+    "qwen27_scaffold": {
+      "n": 3705,
+      "actual_calls": 3475,
+      "no_call_questions": 230,
+      "caps_by_dataset": {
+        "Hi-ToM": 84
+      },
+      "candidate_execution_error_rows": 0,
+      "macro": {
+        "strict": 0.516154970760234,
+        "content": 0.516374269005848,
+        "format": 0.9815789473684211,
+        "raw_strict": 0.49156946854315275,
+        "raw_content": 0.49184419381787803,
+        "raw_format": 0.9769230769230769
+      },
+      "predictions_sha256": "f4878f9101ad3e013cad9ca4a59e25ee90cf62aa5c1c038242e6d8efca94e4a1"
+    },
+    "deepseek_scaffold": {
+      "n": 3705,
+      "actual_calls": 228,
+      "no_call_questions": 3477,
+      "caps_by_dataset": {},
+      "candidate_execution_error_rows": 0,
+      "macro": {
+        "strict": 0.8628654970760234,
+        "content": 0.8628654970760234,
+        "format": 1.0,
+        "raw_strict": 0.6124991215124043,
+        "raw_content": 0.6124991215124043,
+        "raw_format": 1.0
+      },
+      "predictions_sha256": "be8c8341a05c8f4f23dd37b6e1d6792392c7da140794edf840d637a983c572d9"
+    }
+  },
+  "pairs": {
+    "deepseek_direct__qwen27_direct__strict": {
+      "counts": {
+        "preserved_correct": 2141,
+        "both_wrong": 722,
+        "rescued": 503,
+        "regressed": 339
+      },
+      "by_dataset": {
+        "BigToM": {
+          "preserved_correct": 932,
+          "both_wrong": 76,
+          "rescued": 112,
+          "regressed": 20
+        },
+        "Hi-ToM": {
+          "preserved_correct": 555,
+          "rescued": 221,
+          "both_wrong": 224,
+          "regressed": 140
+        },
+        "MMToM-QA": {
+          "both_wrong": 231,
+          "rescued": 92,
+          "preserved_correct": 213,
+          "regressed": 34
+        },
+        "MuMA-ToM": {
+          "both_wrong": 191,
+          "regressed": 145,
+          "preserved_correct": 441,
+          "rescued": 78
+        }
+      },
+      "datasets": {
+        "BigToM": {
+          "delta_pp": 8.070175438596491,
+          "ci95_pp": [
+            6.195462478184991,
+            9.956331877729257
+          ],
+          "clusters": 200
+        },
+        "Hi-ToM": {
+          "delta_pp": 7.105263157894737,
+          "ci95_pp": [
+            3.8323664381489597,
+            10.314754689754684
+          ],
+          "clusters": 120
+        },
+        "MMToM-QA": {
+          "delta_pp": 10.175438596491228,
+          "ci95_pp": [
+            6.321815793885878,
+            14.309491195930466
+          ],
+          "clusters": 133
+        },
+        "MuMA-ToM": {
+          "delta_pp": -7.83625730994152,
+          "ci95_pp": [
+            -11.150234741784038,
+            -4.599056603773585
+          ],
+          "clusters": 225
+        }
+      },
+      "macro_delta_pp": 4.378654970760235,
+      "macro_ci95_pp": [
+        2.8043344389839833,
+        5.974894608759198
+      ],
+      "bootstrap": {
+        "reps": 20000,
+        "seed": 311103,
+        "method": "paired source.group_id cluster within dataset, equal macro, percentile pointwise95%, exploratory, no multiplicity correction"
+      }
+    },
+    "deepseek_direct__qwen27_direct__content": {
+      "counts": {
+        "preserved_correct": 2286,
+        "both_wrong": 662,
+        "rescued": 360,
+        "regressed": 397
+      },
+      "by_dataset": {
+        "BigToM": {
+          "preserved_correct": 934,
+          "both_wrong": 76,
+          "rescued": 110,
+          "regressed": 20
+        },
+        "Hi-ToM": {
+          "preserved_correct": 685,
+          "rescued": 93,
+          "regressed": 184,
+          "both_wrong": 178
+        },
+        "MMToM-QA": {
+          "both_wrong": 226,
+          "rescued": 83,
+          "preserved_correct": 222,
+          "regressed": 39
+        },
+        "MuMA-ToM": {
+          "both_wrong": 182,
+          "regressed": 154,
+          "preserved_correct": 445,
+          "rescued": 74
+        }
+      },
+      "datasets": {
+        "BigToM": {
+          "delta_pp": 7.894736842105263,
+          "ci95_pp": [
+            6.057945566286216,
+            9.734513274336283
+          ],
+          "clusters": 200
+        },
+        "Hi-ToM": {
+          "delta_pp": -7.982456140350878,
+          "ci95_pp": [
+            -11.343804537521814,
+            -4.669603524229075
+          ],
+          "clusters": 120
+        },
+        "MMToM-QA": {
+          "delta_pp": 7.719298245614035,
+          "ci95_pp": [
+            3.642384105960265,
+            11.969147521633706
+          ],
+          "clusters": 133
+        },
+        "MuMA-ToM": {
+          "delta_pp": -9.35672514619883,
+          "ci95_pp": [
+            -12.748538011695906,
+            -6.035502958579881
+          ],
+          "clusters": 225
+        }
+      },
+      "macro_delta_pp": -0.4312865497076024,
+      "macro_ci95_pp": [
+        -2.077130161327633,
+        1.2188933049349695
+      ],
+      "bootstrap": {
+        "reps": 20000,
+        "seed": 311103,
+        "method": "paired source.group_id cluster within dataset, equal macro, percentile pointwise95%, exploratory, no multiplicity correction"
+      }
+    },
+    "student_direct__qwen_scaffold__strict": {
+      "counts": {
+        "rescued": 697,
+        "regressed": 633,
+        "preserved_correct": 1171,
+        "both_wrong": 1204
+      },
+      "by_dataset": {
+        "BigToM": {
+          "rescued": 273,
+          "regressed": 106,
+          "preserved_correct": 657,
+          "both_wrong": 104
+        },
+        "Hi-ToM": {
+          "rescued": 141,
+          "regressed": 313,
+          "preserved_correct": 206,
+          "both_wrong": 480
+        },
+        "MMToM-QA": {
+          "rescued": 125,
+          "both_wrong": 215,
+          "preserved_correct": 110,
+          "regressed": 120
+        },
+        "MuMA-ToM": {
+          "regressed": 94,
+          "both_wrong": 405,
+          "preserved_correct": 198,
+          "rescued": 158
+        }
+      },
+      "datasets": {
+        "BigToM": {
+          "delta_pp": 14.649122807017545,
+          "ci95_pp": [
+            11.541850220264317,
+            17.63192834353882
+          ],
+          "clusters": 200
+        },
+        "Hi-ToM": {
+          "delta_pp": -15.087719298245615,
+          "ci95_pp": [
+            -19.91304347826087,
+            -10.13081024355743
+          ],
+          "clusters": 120
+        },
+        "MMToM-QA": {
+          "delta_pp": 0.8771929824561403,
+          "ci95_pp": [
+            -4.634581105169341,
+            6.185666713194672
+          ],
+          "clusters": 133
+        },
+        "MuMA-ToM": {
+          "delta_pp": 7.485380116959064,
+          "ci95_pp": [
+            3.9145907473309607,
+            11.124121779859484
+          ],
+          "clusters": 225
+        }
+      },
+      "macro_delta_pp": 1.9809941520467835,
+      "macro_ci95_pp": [
+        -0.20605450903034594,
+        4.153234516039431
+      ],
+      "bootstrap": {
+        "reps": 20000,
+        "seed": 311103,
+        "method": "paired source.group_id cluster within dataset, equal macro, percentile pointwise95%, exploratory, no multiplicity correction"
+      }
+    },
+    "student_direct__qwen_scaffold__content": {
+      "counts": {
+        "rescued": 697,
+        "regressed": 633,
+        "preserved_correct": 1171,
+        "both_wrong": 1204
+      },
+      "by_dataset": {
+        "BigToM": {
+          "rescued": 273,
+          "regressed": 106,
+          "preserved_correct": 657,
+          "both_wrong": 104
+        },
+        "Hi-ToM": {
+          "rescued": 141,
+          "regressed": 313,
+          "preserved_correct": 206,
+          "both_wrong": 480
+        },
+        "MMToM-QA": {
+          "rescued": 125,
+          "both_wrong": 215,
+          "preserved_correct": 110,
+          "regressed": 120
+        },
+        "MuMA-ToM": {
+          "regressed": 94,
+          "both_wrong": 405,
+          "preserved_correct": 198,
+          "rescued": 158
+        }
+      },
+      "datasets": {
+        "BigToM": {
+          "delta_pp": 14.649122807017545,
+          "ci95_pp": [
+            11.541850220264317,
+            17.63192834353882
+          ],
+          "clusters": 200
+        },
+        "Hi-ToM": {
+          "delta_pp": -15.087719298245615,
+          "ci95_pp": [
+            -19.91304347826087,
+            -10.13081024355743
+          ],
+          "clusters": 120
+        },
+        "MMToM-QA": {
+          "delta_pp": 0.8771929824561403,
+          "ci95_pp": [
+            -4.634581105169341,
+            6.185666713194672
+          ],
+          "clusters": 133
+        },
+        "MuMA-ToM": {
+          "delta_pp": 7.485380116959064,
+          "ci95_pp": [
+            3.9145907473309607,
+            11.124121779859484
+          ],
+          "clusters": 225
+        }
+      },
+      "macro_delta_pp": 1.9809941520467835,
+      "macro_ci95_pp": [
+        -0.20605450903034594,
+        4.153234516039431
+      ],
+      "bootstrap": {
+        "reps": 20000,
+        "seed": 311103,
+        "method": "paired source.group_id cluster within dataset, equal macro, percentile pointwise95%, exploratory, no multiplicity correction"
+      }
+    },
+    "student_direct__qwen27_scaffold__strict": {
+      "counts": {
+        "both_wrong": 1385,
+        "preserved_correct": 1414,
+        "rescued": 516,
+        "regressed": 390
+      },
+      "by_dataset": {
+        "BigToM": {
+          "both_wrong": 255,
+          "preserved_correct": 631,
+          "rescued": 122,
+          "regressed": 132
+        },
+        "Hi-ToM": {
+          "rescued": 189,
+          "preserved_correct": 329,
+          "regressed": 190,
+          "both_wrong": 432
+        },
+        "MMToM-QA": {
+          "both_wrong": 228,
+          "preserved_correct": 194,
+          "rescued": 112,
+          "regressed": 36
+        },
+        "MuMA-ToM": {
+          "preserved_correct": 260,
+          "both_wrong": 470,
+          "regressed": 32,
+          "rescued": 93
+        }
+      },
+      "datasets": {
+        "BigToM": {
+          "delta_pp": -0.8771929824561403,
+          "ci95_pp": [
+            -3.100088573959256,
+            1.3157894736842104
+          ],
+          "clusters": 200
+        },
+        "Hi-ToM": {
+          "delta_pp": -0.08771929824561403,
+          "ci95_pp": [
+            -4.028021015761821,
+            3.9543927456863095
+          ],
+          "clusters": 120
+        },
+        "MMToM-QA": {
+          "delta_pp": 13.333333333333334,
+          "ci95_pp": [
+            8.928497638724913,
+            18.006993006993007
+          ],
+          "clusters": 133
+        },
+        "MuMA-ToM": {
+          "delta_pp": 7.1345029239766085,
+          "ci95_pp": [
+            4.756242724215156,
+            9.545983701979045
+          ],
+          "clusters": 225
+        }
+      },
+      "macro_delta_pp": 4.875730994152047,
+      "macro_ci95_pp": [
+        3.2023854245478454,
+        6.617845372533729
+      ],
+      "bootstrap": {
+        "reps": 20000,
+        "seed": 311103,
+        "method": "paired source.group_id cluster within dataset, equal macro, percentile pointwise95%, exploratory, no multiplicity correction"
+      }
+    },
+    "student_direct__qwen27_scaffold__content": {
+      "counts": {
+        "both_wrong": 1384,
+        "preserved_correct": 1414,
+        "rescued": 517,
+        "regressed": 390
+      },
+      "by_dataset": {
+        "BigToM": {
+          "both_wrong": 255,
+          "preserved_correct": 631,
+          "rescued": 122,
+          "regressed": 132
+        },
+        "Hi-ToM": {
+          "rescued": 190,
+          "preserved_correct": 329,
+          "regressed": 190,
+          "both_wrong": 431
+        },
+        "MMToM-QA": {
+          "both_wrong": 228,
+          "preserved_correct": 194,
+          "rescued": 112,
+          "regressed": 36
+        },
+        "MuMA-ToM": {
+          "preserved_correct": 260,
+          "both_wrong": 470,
+          "regressed": 32,
+          "rescued": 93
+        }
+      },
+      "datasets": {
+        "BigToM": {
+          "delta_pp": -0.8771929824561403,
+          "ci95_pp": [
+            -3.100088573959256,
+            1.3157894736842104
+          ],
+          "clusters": 200
+        },
+        "Hi-ToM": {
+          "delta_pp": 0.0,
+          "ci95_pp": [
+            -3.961267605633803,
+            4.056526896332714
+          ],
+          "clusters": 120
+        },
+        "MMToM-QA": {
+          "delta_pp": 13.333333333333334,
+          "ci95_pp": [
+            8.928497638724913,
+            18.006993006993007
+          ],
+          "clusters": 133
+        },
+        "MuMA-ToM": {
+          "delta_pp": 7.1345029239766085,
+          "ci95_pp": [
+            4.756242724215156,
+            9.545983701979045
+          ],
+          "clusters": 225
+        }
+      },
+      "macro_delta_pp": 4.897660818713451,
+      "macro_ci95_pp": [
+        3.21944525776689,
+        6.643992325775123
+      ],
+      "bootstrap": {
+        "reps": 20000,
+        "seed": 311103,
+        "method": "paired source.group_id cluster within dataset, equal macro, percentile pointwise95%, exploratory, no multiplicity correction"
+      }
+    },
+    "student_direct__deepseek_scaffold__strict": {
+      "counts": {
+        "rescued": 1584,
+        "preserved_correct": 1603,
+        "regressed": 201,
+        "both_wrong": 317
+      },
+      "by_dataset": {
+        "BigToM": {
+          "rescued": 307,
+          "preserved_correct": 689,
+          "regressed": 74,
+          "both_wrong": 70
+        },
+        "Hi-ToM": {
+          "rescued": 518,
+          "preserved_correct": 446,
+          "both_wrong": 103,
+          "regressed": 73
+        },
+        "MMToM-QA": {
+          "rescued": 287,
+          "preserved_correct": 221,
+          "both_wrong": 53,
+          "regressed": 9
+        },
+        "MuMA-ToM": {
+          "preserved_correct": 247,
+          "rescued": 472,
+          "regressed": 45,
+          "both_wrong": 91
+        }
+      },
+      "datasets": {
+        "BigToM": {
+          "delta_pp": 20.43859649122807,
+          "ci95_pp": [
+            17.787558540555974,
+            22.988530865686034
+          ],
+          "clusters": 200
+        },
+        "Hi-ToM": {
+          "delta_pp": 39.03508771929825,
+          "ci95_pp": [
+            34.56781979869051,
+            43.50877192982456
+          ],
+          "clusters": 120
+        },
+        "MMToM-QA": {
+          "delta_pp": 48.771929824561404,
+          "ci95_pp": [
+            42.9999027237354,
+            54.19975100102481
+          ],
+          "clusters": 133
+        },
+        "MuMA-ToM": {
+          "delta_pp": 49.941520467836256,
+          "ci95_pp": [
+            45.412297601967616,
+            54.4924154025671
+          ],
+          "clusters": 225
+        }
+      },
+      "macro_delta_pp": 39.546783625730995,
+      "macro_ci95_pp": [
+        37.344486370978736,
+        41.757720973560694
+      ],
+      "bootstrap": {
+        "reps": 20000,
+        "seed": 311103,
+        "method": "paired source.group_id cluster within dataset, equal macro, percentile pointwise95%, exploratory, no multiplicity correction"
+      }
+    },
+    "student_direct__deepseek_scaffold__content": {
+      "counts": {
+        "rescued": 1584,
+        "preserved_correct": 1603,
+        "regressed": 201,
+        "both_wrong": 317
+      },
+      "by_dataset": {
+        "BigToM": {
+          "rescued": 307,
+          "preserved_correct": 689,
+          "regressed": 74,
+          "both_wrong": 70
+        },
+        "Hi-ToM": {
+          "rescued": 518,
+          "preserved_correct": 446,
+          "both_wrong": 103,
+          "regressed": 73
+        },
+        "MMToM-QA": {
+          "rescued": 287,
+          "preserved_correct": 221,
+          "both_wrong": 53,
+          "regressed": 9
+        },
+        "MuMA-ToM": {
+          "preserved_correct": 247,
+          "rescued": 472,
+          "regressed": 45,
+          "both_wrong": 91
+        }
+      },
+      "datasets": {
+        "BigToM": {
+          "delta_pp": 20.43859649122807,
+          "ci95_pp": [
+            17.787558540555974,
+            22.988530865686034
+          ],
+          "clusters": 200
+        },
+        "Hi-ToM": {
+          "delta_pp": 39.03508771929825,
+          "ci95_pp": [
+            34.56781979869051,
+            43.50877192982456
+          ],
+          "clusters": 120
+        },
+        "MMToM-QA": {
+          "delta_pp": 48.771929824561404,
+          "ci95_pp": [
+            42.9999027237354,
+            54.19975100102481
+          ],
+          "clusters": 133
+        },
+        "MuMA-ToM": {
+          "delta_pp": 49.941520467836256,
+          "ci95_pp": [
+            45.412297601967616,
+            54.4924154025671
+          ],
+          "clusters": 225
+        }
+      },
+      "macro_delta_pp": 39.546783625730995,
+      "macro_ci95_pp": [
+        37.344486370978736,
+        41.757720973560694
+      ],
+      "bootstrap": {
+        "reps": 20000,
+        "seed": 311103,
+        "method": "paired source.group_id cluster within dataset, equal macro, percentile pointwise95%, exploratory, no multiplicity correction"
+      }
+    }
+  },
+  "history": {
+    "old9B": {
+      "predictions": "private://New-AI4AI/runs/dataset-routing-4k-20261029-01-qwen/evaluation/hidden-20261029T040307610604Z/scaffold/predictions.jsonl",
+      "sha256": "b6f661f8d8a42eff02f98347984b8a96b19860a5b1d9a9cab65011725204a1ed",
+      "new": "qwen_scaffold",
+      "content": {
+        "counts": {
+          "rescued": 779,
+          "regressed": 730,
+          "preserved_correct": 1089,
+          "both_wrong": 1107
+        },
+        "by_dataset": {
+          "BigToM": {
+            "rescued": 303,
+            "regressed": 113,
+            "preserved_correct": 627,
+            "both_wrong": 97
+          },
+          "Hi-ToM": {
+            "rescued": 160,
+            "regressed": 315,
+            "preserved_correct": 187,
+            "both_wrong": 478
+          },
+          "MMToM-QA": {
+            "rescued": 158,
+            "both_wrong": 133,
+            "preserved_correct": 77,
+            "regressed": 202
+          },
+          "MuMA-ToM": {
+            "regressed": 100,
+            "both_wrong": 399,
+            "rescued": 158,
+            "preserved_correct": 198
+          }
+        },
+        "datasets": {
+          "BigToM": {
+            "delta_pp": 16.666666666666668,
+            "ci95_pp": [
+              13.245484137172198,
+              20.087336244541483
+            ],
+            "clusters": 200
+          },
+          "Hi-ToM": {
+            "delta_pp": -13.596491228070175,
+            "ci95_pp": [
+              -18.48307203728035,
+              -8.661417322834646
+            ],
+            "clusters": 120
+          },
+          "MMToM-QA": {
+            "delta_pp": -7.719298245614035,
+            "ci95_pp": [
+              -14.14489200595829,
+              -1.4032642582065131
+            ],
+            "clusters": 133
+          },
+          "MuMA-ToM": {
+            "delta_pp": 6.783625730994152,
+            "ci95_pp": [
+              2.82021151586369,
+              10.776361529548089
+            ],
+            "clusters": 225
+          }
+        },
+        "macro_delta_pp": 0.5336257309941526,
+        "macro_ci95_pp": [
+          -1.8929265699092839,
+          2.9169108403395008
+        ],
+        "bootstrap": {
+          "reps": 20000,
+          "seed": 311103,
+          "method": "paired source.group_id cluster within dataset, equal macro, percentile pointwise95%, exploratory, no multiplicity correction"
+        }
+      },
+      "strict_macro": 0.470687134502924,
+      "content_macro": 0.4818713450292398
+    },
+    "oldDeep": {
+      "predictions": "private://New-AI4AI/runs/dataset-routing-4k-20261029-01-deepseek/evaluation/hidden-20261029T044259612720Z/scaffold/predictions.jsonl",
+      "sha256": "1db64a9c374850c1bebeee2ed1effbb1f50e5d4bd4296ac112163693a098484a",
+      "new": "deepseek_scaffold",
+      "content": {
+        "counts": {
+          "preserved_correct": 2972,
+          "rescued": 215,
+          "both_wrong": 338,
+          "regressed": 180
+        },
+        "by_dataset": {
+          "BigToM": {
+            "preserved_correct": 896,
+            "rescued": 100,
+            "both_wrong": 91,
+            "regressed": 53
+          },
+          "Hi-ToM": {
+            "preserved_correct": 910,
+            "rescued": 54,
+            "both_wrong": 157,
+            "regressed": 19
+          },
+          "MMToM-QA": {
+            "preserved_correct": 498,
+            "regressed": 21,
+            "both_wrong": 41,
+            "rescued": 10
+          },
+          "MuMA-ToM": {
+            "preserved_correct": 668,
+            "regressed": 87,
+            "both_wrong": 49,
+            "rescued": 51
+          }
+        },
+        "datasets": {
+          "BigToM": {
+            "delta_pp": 4.12280701754386,
+            "ci95_pp": [
+              1.76678445229682,
+              6.448834492191946
+            ],
+            "clusters": 200
+          },
+          "Hi-ToM": {
+            "delta_pp": 3.0701754385964914,
+            "ci95_pp": [
+              0.7011240025110858,
+              5.453066353264696
+            ],
+            "clusters": 120
+          },
+          "MMToM-QA": {
+            "delta_pp": -1.9298245614035088,
+            "ci95_pp": [
+              -4.220834064584065,
+              0.17761989342806395
+            ],
+            "clusters": 133
+          },
+          "MuMA-ToM": {
+            "delta_pp": -4.2105263157894735,
+            "ci95_pp": [
+              -7.836312872442389,
+              -0.702576112412178
+            ],
+            "clusters": 225
+          }
+        },
+        "macro_delta_pp": 0.26315789473684226,
+        "macro_ci95_pp": [
+          -1.0877173830491542,
+          1.5947458301660005
+        ],
+        "bootstrap": {
+          "reps": 20000,
+          "seed": 311103,
+          "method": "paired source.group_id cluster within dataset, equal macro, percentile pointwise95%, exploratory, no multiplicity correction"
+        }
+      },
+      "strict_macro": 0.8602339181286549,
+      "content_macro": 0.8602339181286549
+    }
+  },
+  "unique_response_ids": 22228,
+  "new_analysis_model_calls": 0,
+  "claim": "Observed development-test set, single Builder per model, no test feedback to candidates"
+}

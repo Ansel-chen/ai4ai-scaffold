@@ -1,0 +1,188 @@
+{
+  "version": "tom-data-v3-ai4ai-1200",
+  "split_seed": 260812307,
+  "split_unit": "item",
+  "split_method": "fixed-seed random sample within each benchmark",
+  "validation_counts": {
+    "BigToM": 60,
+    "Hi-ToM": 60,
+    "MMToM-QA": 30,
+    "MuMA-ToM": 45
+  },
+  "sources": [
+    {
+      "path": "bigtom/generate_conditions.py",
+      "repo": "cicl-stanford/procedural-evals-tom",
+      "commit": "5ed88e37fd3846902020cd737c0dd28bad4f2545",
+      "source_path": "code/src/generate_conditions.py",
+      "url": "https://raw.githubusercontent.com/cicl-stanford/procedural-evals-tom/5ed88e37fd3846902020cd737c0dd28bad4f2545/code/src/generate_conditions.py",
+      "sha256": "1b214baa048af8b2924298dc0aa3f24cbeda6ef5670eafc4d5684395f9288ced"
+    },
+    {
+      "path": "bigtom/bigtom.csv",
+      "repo": "cicl-stanford/procedural-evals-tom",
+      "commit": "5ed88e37fd3846902020cd737c0dd28bad4f2545",
+      "source_path": "data/bigtom/bigtom.csv",
+      "url": "https://raw.githubusercontent.com/cicl-stanford/procedural-evals-tom/5ed88e37fd3846902020cd737c0dd28bad4f2545/data/bigtom/bigtom.csv",
+      "sha256": "a14884fbff5b61d3fa194ab166764b553ab795fcb1359e69d1282eadf3011a46"
+    },
+    {
+      "path": "bigtom/LICENSE",
+      "repo": "cicl-stanford/procedural-evals-tom",
+      "commit": "5ed88e37fd3846902020cd737c0dd28bad4f2545",
+      "source_path": "LICENSE",
+      "url": "https://raw.githubusercontent.com/cicl-stanford/procedural-evals-tom/5ed88e37fd3846902020cd737c0dd28bad4f2545/LICENSE",
+      "sha256": "2121798cc1a3564a2ee14b119dd4d082a7b48431174bbb394d5d05c93c3b1a4f"
+    },
+    {
+      "path": "hitom/hitom.json",
+      "repo": "ying-hui-he/Hi-ToM_dataset",
+      "commit": "4279d3f783ff4f3b9fcced2a2fec9f6328683f82",
+      "source_path": "Hi-ToM_data/Hi-ToM_data.json",
+      "url": "https://raw.githubusercontent.com/ying-hui-he/Hi-ToM_dataset/4279d3f783ff4f3b9fcced2a2fec9f6328683f82/Hi-ToM_data/Hi-ToM_data.json",
+      "sha256": "088b6c54d21d1a0d3045812f36ac8b5b342346a6a996c003738976730ac256f4"
+    },
+    {
+      "path": "mmtom/mmtom.json",
+      "repo": "chuanyangjin/MMToM-QA",
+      "commit": "9db1ffd8f460736f8d9f4de5ff5339a52893edfe",
+      "source_path": "Benchmark/questions.json",
+      "url": "https://raw.githubusercontent.com/chuanyangjin/MMToM-QA/9db1ffd8f460736f8d9f4de5ff5339a52893edfe/Benchmark/questions.json",
+      "sha256": "54a6b908f793f660554f31bc60ae04d58c289f057229f50f74ed696589c45ede"
+    },
+    {
+      "path": "muma/muma_q.json",
+      "repo": "SCAI-JHU/MuMA-ToM",
+      "commit": "a62569aff7c99c60f37b037537a26fac5125b49c",
+      "source_path": "Files/questions.json",
+      "url": "https://raw.githubusercontent.com/SCAI-JHU/MuMA-ToM/a62569aff7c99c60f37b037537a26fac5125b49c/Files/questions.json",
+      "sha256": "c38b858f7a7c9416da1ada21b393b601bb87132881020965d06e8037360cacb0"
+    },
+    {
+      "path": "muma/muma_t.json",
+      "repo": "SCAI-JHU/MuMA-ToM",
+      "commit": "a62569aff7c99c60f37b037537a26fac5125b49c",
+      "source_path": "Files/texts.json",
+      "url": "https://raw.githubusercontent.com/SCAI-JHU/MuMA-ToM/a62569aff7c99c60f37b037537a26fac5125b49c/Files/texts.json",
+      "sha256": "f986f65aab8d6abb9de91a93031f44307c7b82c57bddb07ef9ec420372587d1f"
+    }
+  ],
+  "datasets": {
+    "BigToM": {
+      "total": 1200,
+      "validation": 60,
+      "hidden": 1140,
+      "options": 2,
+      "groups": 200,
+      "group_overlap": 52,
+      "public_input_overlap": 0,
+      "duplicate_input_extra_rows": 0,
+      "gold_counts": {
+        "0": 605,
+        "1": 595
+      }
+    },
+    "Hi-ToM": {
+      "total": 1200,
+      "validation": 60,
+      "hidden": 1140,
+      "options": 15,
+      "groups": 120,
+      "group_overlap": 52,
+      "public_input_overlap": 0,
+      "duplicate_input_extra_rows": 0,
+      "gold_counts": {
+        "0": 139,
+        "1": 117,
+        "2": 53,
+        "3": 58,
+        "4": 52,
+        "5": 124,
+        "6": 89,
+        "7": 40,
+        "8": 34,
+        "9": 16,
+        "10": 110,
+        "11": 205,
+        "12": 41,
+        "13": 51,
+        "14": 71
+      }
+    },
+    "MMToM-QA": {
+      "total": 600,
+      "validation": 30,
+      "hidden": 570,
+      "options": 2,
+      "groups": 134,
+      "group_overlap": 26,
+      "public_input_overlap": 0,
+      "duplicate_input_extra_rows": 1,
+      "gold_counts": {
+        "0": 292,
+        "1": 308
+      }
+    },
+    "MuMA-ToM": {
+      "total": 900,
+      "validation": 45,
+      "hidden": 855,
+      "options": 3,
+      "groups": 225,
+      "group_overlap": 40,
+      "public_input_overlap": 0,
+      "duplicate_input_extra_rows": 0,
+      "gold_counts": {
+        "0": 292,
+        "1": 311,
+        "2": 297
+      }
+    }
+  },
+  "preparer_sha256": "0e2a50875f3979f2f937f367390b7e3bea1b4856bf2be7e142b858dd18c9d0d1",
+  "bigtom": {
+    "included": 1200,
+    "official_condition_items": 800,
+    "raw_goal_items": 400,
+    "tasks": [
+      "belief",
+      "goal",
+      "action"
+    ],
+    "initial_belief": 1,
+    "conditions": [
+      "observed_world_change",
+      "unobserved_world_change"
+    ],
+    "categories": {
+      "action/aware": 200,
+      "action/unaware": 200,
+      "belief/aware": 200,
+      "belief/unaware": 200,
+      "goal/aware": 200,
+      "goal/unaware": 200
+    },
+    "goal_choice_rules_by_story": {
+      "question_alternatives": 61,
+      "original_yes_no_question": 32,
+      "official_answer_pair": 107
+    },
+    "goal_review_file": "bigtom_goal_review.jsonl",
+    "choices_note": "107 official answer pairs; 61 literal question alternatives; 32 original Yes/No questions. No model-generated gold labels.",
+    "initial_belief_reason": "Preserve original Story's explicit belief; AI4AI setting remains unconfirmed."
+  },
+  "hi_tom": {
+    "official_note_preserved": true,
+    "group_method": "identical published candidate-location list; 120 groups of ten variants"
+  },
+  "claim": "Matches AI4AI's reported six-category/count structure; exact author choices, initial-belief setting, seed and evaluation population remain unconfirmed. Development evidence.",
+  "file_hashes": {
+    "bigtom_goal_review.jsonl": "84ff389cfcb2a9375d5bef3fa69613d9bea25a4a15d1202ad90a96115c59986e",
+    "hidden.jsonl": "2668fa168d3ebd3fc80007f0c8307eda00204cde6ee98316eccb9f8aee0c351b",
+    "official_bigtom_conditions/1_forward_action_false_belief/stories.csv": "d695b21268319be9b285f37707c98633cbdeb32f82e9b64f73d266c043ccef23",
+    "official_bigtom_conditions/1_forward_action_true_belief/stories.csv": "1da2c4567ebfa68bad089e001cdb25dfbcd9e82af822b05db735e778b3782e6e",
+    "official_bigtom_conditions/1_forward_belief_false_belief/stories.csv": "87f771ad4b57011ccebeb8766e4b6dd578f2de4d695d025a0d868b490efa2882",
+    "official_bigtom_conditions/1_forward_belief_true_belief/stories.csv": "aa8d16b373e2d2718f952ccea91632e6077207041fa71c688004b80a084b7be7",
+    "validation.jsonl": "c5dd8a3c776085a86a9e04cc1f447fd4b49b24f4d43dee66914b6c8e56d6a06b"
+  }
+}

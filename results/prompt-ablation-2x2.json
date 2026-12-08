@@ -1,0 +1,156 @@
+{
+  "experiment": "2x2 human-controlled prompt ablation",
+  "run_chain": "prompt-ablation-20261029-01 -> prompt-ablation-resume-20261101-01 -> prompt-ablation-resume-20261102-01",
+  "date": "2026-11-02 (Asia/Shanghai)",
+  "split": "development-test",
+  "n_per_condition": 3705,
+  "validation_n": 195,
+  "total_valid_calls": 15795,
+  "conditions": [
+    {
+      "id": "U-A",
+      "label": "Unified prompt + analysis output",
+      "n": 3705,
+      "content_macro": 0.490497,
+      "strict_macro": 0.490497,
+      "format_macro": 0.858114,
+      "content_by_dataset": {
+        "BigToM": 0.765789,
+        "Hi-ToM": 0.316667,
+        "MMToM-QA": 0.477193,
+        "MuMA-ToM": 0.402339
+      },
+      "output_limit_hits": 570,
+      "output_tokens": 4226528,
+      "median_output_tokens_by_dataset": {
+        "BigToM": 263.0,
+        "Hi-ToM": 1217.5,
+        "MMToM-QA": 464.0,
+        "MuMA-ToM": 424
+      },
+      "output_le_8": 0
+    },
+    {
+      "id": "U-D",
+      "label": "Unified prompt + answer only",
+      "n": 3705,
+      "content_macro": 0.475731,
+      "strict_macro": 0.475731,
+      "format_macro": 1.0,
+      "content_by_dataset": {
+        "BigToM": 0.683333,
+        "Hi-ToM": 0.446491,
+        "MMToM-QA": 0.421053,
+        "MuMA-ToM": 0.352047
+      },
+      "output_limit_hits": 0,
+      "output_tokens": 18525,
+      "median_output_tokens_by_dataset": {
+        "BigToM": 5.0,
+        "Hi-ToM": 5.0,
+        "MMToM-QA": 5.0,
+        "MuMA-ToM": 5
+      },
+      "output_le_8": 3705
+    },
+    {
+      "id": "R-A",
+      "label": "Dataset-routed prompt + analysis output",
+      "n": 3705,
+      "content_macro": 0.423319,
+      "strict_macro": 0.420541,
+      "format_macro": 0.766813,
+      "content_by_dataset": {
+        "BigToM": 0.688596,
+        "Hi-ToM": 0.264912,
+        "MMToM-QA": 0.373684,
+        "MuMA-ToM": 0.366082
+      },
+      "output_limit_hits": 882,
+      "output_tokens": 5745414,
+      "median_output_tokens_by_dataset": {
+        "BigToM": 246.0,
+        "Hi-ToM": 3572.0,
+        "MMToM-QA": 619.5,
+        "MuMA-ToM": 604
+      },
+      "output_le_8": 0
+    },
+    {
+      "id": "R-D",
+      "label": "Dataset-routed prompt + answer only",
+      "n": 3705,
+      "content_macro": 0.472003,
+      "strict_macro": 0.472003,
+      "format_macro": 1.0,
+      "content_by_dataset": {
+        "BigToM": 0.674561,
+        "Hi-ToM": 0.42807,
+        "MMToM-QA": 0.426316,
+        "MuMA-ToM": 0.359064
+      },
+      "output_limit_hits": 0,
+      "output_tokens": 18525,
+      "median_output_tokens_by_dataset": {
+        "BigToM": 5.0,
+        "Hi-ToM": 5.0,
+        "MMToM-QA": 5.0,
+        "MuMA-ToM": 5
+      },
+      "output_le_8": 3705
+    }
+  ],
+  "content_macro_contrasts": {
+    "analysis_at_unified": {
+      "estimate_pp": 1.476608,
+      "ci95_pp": [
+        -0.658434,
+        3.66101
+      ]
+    },
+    "analysis_at_routed": {
+      "estimate_pp": -4.868421,
+      "ci95_pp": [
+        -7.026621,
+        -2.739041
+      ]
+    },
+    "routing_at_analysis": {
+      "estimate_pp": -6.717836,
+      "ci95_pp": [
+        -8.667736,
+        -4.786091
+      ]
+    },
+    "routing_at_direct": {
+      "estimate_pp": -0.372807,
+      "ci95_pp": [
+        -1.306125,
+        0.55259
+      ]
+    },
+    "analysis_main": {
+      "estimate_pp": -1.695906,
+      "ci95_pp": [
+        -3.60024,
+        0.179672
+      ]
+    },
+    "routing_main": {
+      "estimate_pp": -3.545322,
+      "ci95_pp": [
+        -4.663951,
+        -2.41697
+      ]
+    },
+    "interaction": {
+      "estimate_pp": -6.345029,
+      "ci95_pp": [
+        -8.438441,
+        -4.276407
+      ]
+    }
+  },
+  "authorship": "Human-controlled recombination of frozen prompt texts; not an independent Builder artifact.",
+  "source": "reports/2026-11-02-prompt-ablation-2x2.md; reports/data/prompt-ablation-analysis.json"
+}

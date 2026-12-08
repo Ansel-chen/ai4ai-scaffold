@@ -1,0 +1,59 @@
+{
+  "scope": "Follow-up method comparisons run in a separate local GEPA working tree; documented here for research lineage, not shipped as part of this harness.",
+  "date_range": "2026-11-11 to 2026-12-03",
+  "data": "146 search-train / 48 validation / 1 isolation item, plus the 3705-item development test; all observed, not blind.",
+  "gepa_prompt": {
+    "baseline_content_percent": 46.747,
+    "seeds": [
+      261201,
+      261202,
+      261203
+    ],
+    "pareto_content_percent": [
+      45.665,
+      48.282,
+      48.399
+    ],
+    "pareto_mean_percent": 47.449,
+    "current_best_content_percent": [
+      46.827,
+      46.338,
+      47.493
+    ],
+    "current_best_mean_percent": 46.886,
+    "npo_content_percent": [
+      47.763,
+      49.02,
+      47.208
+    ],
+    "npo_mean_percent": 47.997
+  },
+  "selector_ablation": {
+    "current_best_minus_pareto_mean_pp": -0.563,
+    "range_pp": [
+      -1.944,
+      1.162
+    ],
+    "positive_seeds": 1,
+    "seed_count": 3,
+    "metric": "four-benchmark equal-weight Content macro on 3705 items"
+  },
+  "gepa_code": {
+    "run": "gepa-code-qwen27-s261201-finaldev-resume4-20261203",
+    "n": 3705,
+    "content_macro_percent": 46.41,
+    "strict_macro_percent": 46.18,
+    "format_macro_percent": 81.37,
+    "student_calls": 3705,
+    "complete_responses": 3702,
+    "failed_or_interrupted_responses": 3,
+    "output_limit_hits": 670,
+    "candidate_sha256": "f59bb28a065287cc56613313953676f839ad68efb7de14987b6720496329fe59",
+    "note": "No paired Vanilla baseline was run on the same 3705 items for this candidate; it cannot be claimed as an improvement over Vanilla."
+  },
+  "sources": [
+    "reports/2026-11-30-selector-ablation.md",
+    "reports/2026-12-03-gepa-code-finaldev.md",
+    "reports/2026-11-30-followup-roadmap.md"
+  ]
+}

@@ -1,0 +1,58 @@
+[
+  {
+    "repository": "ShengranHu/ADAS",
+    "commit": "2702bee8fefda42255efc5be9f60e3bd3db96ae4",
+    "file": "_mmlu/search.py",
+    "local_file": "reports/scaffold-methods-20261110/official-repos/ShengranHu__ADAS___mmlu__search.py",
+    "sha256": "749503b4454f97e105eed7e96fb5d402ef26fd0905b80f91a5d29a6045957228",
+    "url": "https://raw.githubusercontent.com/ShengranHu/ADAS/2702bee8fefda42255efc5be9f60e3bd3db96ae4/_mmlu/search.py"
+  },
+  {
+    "repository": "ShengranHu/ADAS",
+    "commit": "2702bee8fefda42255efc5be9f60e3bd3db96ae4",
+    "file": "_mmlu/mmlu_prompt.py",
+    "local_file": "reports/scaffold-methods-20261110/official-repos/ShengranHu__ADAS___mmlu__mmlu_prompt.py",
+    "sha256": "60ff5bfe049fc011d1345dc715e89ccdde017f58d44734f528a7f7b1487fa368",
+    "url": "https://raw.githubusercontent.com/ShengranHu/ADAS/2702bee8fefda42255efc5be9f60e3bd3db96ae4/_mmlu/mmlu_prompt.py"
+  },
+  {
+    "repository": "FoundationAgents/AFlow",
+    "commit": "3f457218fc716093fe53f6df8a5d5e6379d66346",
+    "file": "scripts/optimizer.py",
+    "local_file": "reports/scaffold-methods-20261110/official-repos/FoundationAgents__AFlow__scripts__optimizer.py",
+    "sha256": "26cc9ac8f99177ed670c75fd6a265294c1dbaf1518e41f383eaf1d980b3968e5",
+    "url": "https://raw.githubusercontent.com/FoundationAgents/AFlow/3f457218fc716093fe53f6df8a5d5e6379d66346/scripts/optimizer.py"
+  },
+  {
+    "repository": "FoundationAgents/AFlow",
+    "commit": "3f457218fc716093fe53f6df8a5d5e6379d66346",
+    "file": "scripts/evaluator.py",
+    "local_file": "reports/scaffold-methods-20261110/official-repos/FoundationAgents__AFlow__scripts__evaluator.py",
+    "sha256": "5d115ac921b69f9d5055300cf52969c5e0b4474ab2f5daad13b8af988218616e",
+    "url": "https://raw.githubusercontent.com/FoundationAgents/AFlow/3f457218fc716093fe53f6df8a5d5e6379d66346/scripts/evaluator.py"
+  },
+  {
+    "repository": "FoundationAgents/AFlow",
+    "commit": "3f457218fc716093fe53f6df8a5d5e6379d66346",
+    "file": "requirements.txt",
+    "local_file": "reports/scaffold-methods-20261110/official-repos/FoundationAgents__AFlow__requirements.txt",
+    "sha256": "21bc64388dfe2306df72edb3579c1336d6447eebd8378fb79f4711d8c0ab103f",
+    "url": "https://raw.githubusercontent.com/FoundationAgents/AFlow/3f457218fc716093fe53f6df8a5d5e6379d66346/requirements.txt"
+  },
+  {
+    "repository": "gepa-ai/gepa",
+    "commit": "ce5b0d6e3d6af6c6dbec6de2c54536bbb961d309",
+    "file": "src/gepa/core/adapter.py",
+    "local_file": "reports/scaffold-methods-20261110/official-repos/gepa-ai__gepa__src__gepa__core__adapter.py",
+    "sha256": "ba79fb40682f7372f386f0d39358fa4866c3d06978d4a658fcbc711617e80694",
+    "url": "https://raw.githubusercontent.com/gepa-ai/gepa/ce5b0d6e3d6af6c6dbec6de2c54536bbb961d309/src/gepa/core/adapter.py"
+  },
+  {
+    "repository": "gepa-ai/gepa",
+    "commit": "ce5b0d6e3d6af6c6dbec6de2c54536bbb961d309",
+    "file": "src/gepa/proposer/reflective_mutation/reflective_mutation.py",
+    "local_file": "reports/scaffold-methods-20261110/official-repos/gepa-ai__gepa__src__gepa__proposer__reflective_mutation__reflective_mutation.py",
+    "sha256": "674d595763c66d4c8d089d1edba14e48ef7ace1dc469fead6304c2325d350dfb",
+    "url": "https://raw.githubusercontent.com/gepa-ai/gepa/ce5b0d6e3d6af6c6dbec6de2c54536bbb961d309/src/gepa/proposer/reflective_mutation/reflective_mutation.py"
+  }
+]

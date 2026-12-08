@@ -1,0 +1,60 @@
+# Public copy of the run configuration.
+# Paths are placeholders: put the frozen weights under models/ and make `qwen`
+# available on PATH, or edit the paths for your host. Protocol fields (model
+# names, budgets, sampling, workers) are the frozen values; changing them is a
+# protocol delta and must be recorded.
+# 两个模型共用显卡，程序顺序切换。权重只复用，不复制 13 GB 文件。
+student:
+  name: Qwen/Qwen3.5-2B
+  path: models/student
+  port: 8001
+  context: 8192
+  gpu_memory: 0.85
+teacher:
+  name: Qwen/Qwen3.5-9B-AWQ
+  path: models/teacher
+  port: 8000
+  context: 131072
+  gpu_memory: 0.86
+self_builder:
+  # Same frozen2B weight path/name as student; coding mode follows the local9B Builder.
+  context: 131072
+  gpu_memory: 0.86
+  dtype: bfloat16
+qwen_code: qwen
+deepseek:
+  model: deepseek-flash
+  expected_name: DeepSeek-V4.1-Flash
+  base_url: https://api.deepseek.com/v1
+  api_key_env: Deepseek_api_key
+  context: 1048576
+  output_tokens: 65536
+  reasoning_effort: high
+qwen_api:
+  model: qwen3.5-27b
+  base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+  api_key_env: Qwen_api_key
+  context: 131072
+  output_tokens: 32768
+  thinking_budget: 16384
+  answer_tokens: 16384
+teacher_output_tokens: 32768
+# Qwen3.5 official thinking / precise coding sampling.
+teacher_sampling:
+  temperature: 0.6
+  top_p: 0.95
+  top_k: 20
+  min_p: 0.0
+  presence_penalty: 0.0
+  repetition_penalty: 1.0
+workers: 4
+validation_timeout: 1800
+build_seconds: 14400
+builder_turn_seconds: 1800
+builder_rounds: 3
+selection_timeout: 300
+evaluation_seconds: 45000
+split_seed: 260812307
+data_dir: data/v3
+data_version: tom-data-v3-ai4ai-1200
+validation_counts: {BigToM: 60, Hi-ToM: 60, MMToM-QA: 30, MuMA-ToM: 45}

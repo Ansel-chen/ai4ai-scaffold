@@ -1,0 +1,25 @@
+cff-version: 1.2.0
+message: "If you use this repository, please cite it as below."
+type: software
+title: "AI4AI Scaffold Lab: Test-Time Strong-to-Weak Capability Transfer on Theory-of-Mind Tasks"
+version: 1.0.0
+date-released: 2026-12-09
+authors:
+  - family-names: Chen
+    given-names: Yihan
+    alias: Ansel-chen
+repository-code: "https://github.com/Ansel-chen/ai4ai-scaffold"
+url: "https://github.com/Ansel-chen/ai4ai-scaffold"
+abstract: >-
+  A public research record of a test-time AI4AI harness: a stronger Builder
+  writes a Python scaffold for a frozen Qwen3.5-2B Student on four
+  Theory-of-Mind benchmarks, with paired development-test results, protocol
+  details, provenance, and an explicit limitations section.
+keywords:
+  - ai4ai
+  - theory-of-mind
+  - scaffold
+  - harness
+  - llm-agents
+  - qwen
+  - evaluation

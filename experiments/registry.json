@@ -1,0 +1,150 @@
+{
+  "schema_version": "1.0",
+  "generated_from": "audited local reports; see each entry's sources",
+  "experiments": [
+    {
+      "id": "data-v3-construction",
+      "date": "2026-10-09/10",
+      "kind": "data",
+      "status": "completed",
+      "question": "Build a fixed 195-validation / 3705-development split for four ToM benchmarks with reproducible provenance.",
+      "n": 3900,
+      "conditions": 1,
+      "headline": "195 validation + 3705 development items; BigToM 1200, Hi-ToM 1200, MMToM-QA 600, MuMA-ToM 900.",
+      "canonical": false,
+      "sources": [
+        "data/QUALITY.md",
+        "data/v3/manifest.json"
+      ]
+    },
+    {
+      "id": "five-groups-4k-20261021",
+      "date": "2026-10-21/22",
+      "kind": "main",
+      "status": "completed",
+      "question": "At a uniform 4K answer budget, how do four direct models and two Builder-written scaffolds compare?",
+      "n": 3705,
+      "conditions": 5,
+      "headline": "2B 46.40, 9B 55.97, DeepSeek 64.54, 9B scaffold 50.34, DeepSeek scaffold 86.49 (Strict macro).",
+      "canonical": false,
+      "sources": [
+        "reports/2026-10-21-five-groups-4k.md"
+      ]
+    },
+    {
+      "id": "self-scaffold-20261029-01",
+      "date": "2026-10-29",
+      "kind": "main",
+      "status": "failed",
+      "question": "Can the frozen 2B model build a scaffold for itself?",
+      "n": 3705,
+      "conditions": 1,
+      "headline": "All three candidate rounds failed Qwen Code tool-call protection; the model's raw selection was rejected and Vanilla was retained. Not a successful self-build.",
+      "canonical": false,
+      "sources": [
+        "reports/2026-10-29-six-groups-4k.md"
+      ]
+    },
+    {
+      "id": "dataset-routing-4k-20261029-01",
+      "date": "2026-10-29",
+      "kind": "main",
+      "status": "completed",
+      "question": "Does an explicit dataset-routing hint change what three Builders produce at 4K?",
+      "n": 3705,
+      "conditions": 3,
+      "headline": "9B 47.07, DeepSeek system 86.02, 2B self-builder failed and retained Vanilla (46.64). The 9B result did not reproduce the earlier 50.34.",
+      "canonical": false,
+      "sources": [
+        "reports/2026-10-29-dataset-routing-4k.md"
+      ]
+    },
+    {
+      "id": "prompt-ablation-20261029-01",
+      "date": "2026-10-29 to 2026-11-02",
+      "kind": "diagnostic",
+      "status": "completed",
+      "question": "How do two prompt-level factors (unified vs dataset-routed task steps; analysis output vs answer only) interact?",
+      "n": 3705,
+      "conditions": 4,
+      "headline": "Content macro: U-A 49.05, U-D 47.57, R-A 42.33, R-D 47.20. Strong interaction: analysis helps the unified prompt on BigToM but hurts Hi-ToM under 4K.",
+      "canonical": false,
+      "sources": [
+        "reports/2026-11-02-prompt-ablation-2x2.md"
+      ]
+    },
+    {
+      "id": "paired-validation-20261102",
+      "date": "2026-11-02",
+      "kind": "validation-screen",
+      "status": "completed-with-one-failure",
+      "question": "Screen eight conditions on the 195-item validation set after adding paired rescue/harm feedback.",
+      "n": 195,
+      "conditions": 8,
+      "headline": "Seven valid rows; 2B self-builder failed. DeepSeek scaffold 92.78 Strict, 27B scaffold 53.75, 9B scaffold 50.00, 27B direct 67.36, DeepSeek direct 60.56, 9B direct 52.36, 2B direct 40.14.",
+      "canonical": false,
+      "sources": [
+        "reports/2026-11-02-eight-condition-validation.md"
+      ]
+    },
+    {
+      "id": "frozen-test-20261103-01",
+      "final_run": "frozen-test-resume-20261110-01",
+      "date": "2026-11-03 to 2026-11-10",
+      "kind": "main",
+      "status": "completed",
+      "question": "Freeze the seven selected conditions and evaluate all 3705 development items under one protocol.",
+      "n": 3705,
+      "conditions": 7,
+      "headline": "2B 46.74, 9B 60.83, 27B 68.51, DeepSeek 68.94; 9B scaffold 48.72, 27B scaffold 51.64, DeepSeek system 86.29 (Content macro).",
+      "canonical": true,
+      "sources": [
+        "reports/2026-11-10-frozen-seven-condition-test.md",
+        "reports/data/final-seven-analysis.json"
+      ]
+    },
+    {
+      "id": "gepa-prompt-20261111",
+      "date": "2026-11-11 to 2026-11-26",
+      "kind": "follow-up",
+      "status": "completed",
+      "question": "Can official GEPA optimize a single prompt for 27B -> 2B on the same ToM tasks?",
+      "n": 3705,
+      "conditions": 3,
+      "headline": "Three GEPA seeds: 45.67, 48.28, 48.40 Content (mean 47.45) vs 46.75 seed baseline; NPO control mean 48.00.",
+      "canonical": false,
+      "sources": [
+        "reports/2026-11-30-selector-ablation.md",
+        "reports/2026-11-30-followup-roadmap.md"
+      ]
+    },
+    {
+      "id": "selector-ablation-20261130",
+      "date": "2026-11-30",
+      "kind": "follow-up",
+      "status": "completed",
+      "question": "Does GEPA's instance-Pareto parent selection beat current_best selection at matched budget?",
+      "n": 3705,
+      "conditions": 2,
+      "headline": "Pareto mean 47.449 vs current_best 46.886; current_best minus Pareto -0.56 pp, positive in 1/3 seeds.",
+      "canonical": false,
+      "sources": [
+        "reports/2026-11-30-selector-ablation.md"
+      ]
+    },
+    {
+      "id": "gepa-code-20261203",
+      "date": "2026-12-01/03",
+      "kind": "follow-up",
+      "status": "completed",
+      "question": "Can the official GEPA library optimize a Python scaffold artifact under the one-Student-call contract?",
+      "n": 3705,
+      "conditions": 1,
+      "headline": "Selected candidate Content 46.41, Strict 46.18, Format 81.37; 3 interrupted Student calls; 670/3705 output-limit hits. No paired Vanilla baseline.",
+      "canonical": false,
+      "sources": [
+        "reports/2026-12-03-gepa-code-finaldev.md"
+      ]
+    }
+  ]
+}

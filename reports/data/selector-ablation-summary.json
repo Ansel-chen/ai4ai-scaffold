@@ -1,0 +1,933 @@
+{
+  "created_at": "2026-11-30T10:38:29.920130+00:00",
+  "scope": "Known development evidence only; no blind-test claim. Three paired search seeds are descriptive and do not establish general stability.",
+  "primary_metric": "four-dataset equal-weight Content macro",
+  "across_seeds": {
+    "seed_count": 3,
+    "pareto_content_mean_percent": 47.44883040935673,
+    "pareto_content_range_percent": [
+      45.66520467836258,
+      48.39912280701755
+    ],
+    "current_best_content_mean_percent": 46.885964912280706,
+    "current_best_content_range_percent": [
+      46.33771929824562,
+      47.49269005847953
+    ],
+    "current_best_minus_pareto_mean_pp": -0.5628654970760233,
+    "current_best_minus_pareto_range_pp": [
+      -1.9444444444444444,
+      1.1622807017543861
+    ],
+    "current_best_positive_vs_pareto_seeds": 1,
+    "current_best_minus_baseline_mean_pp": 0.13888888888888892,
+    "current_best_positive_vs_baseline_seeds": 2
+  },
+  "comparisons": [
+    {
+      "seed": 261201,
+      "n": 3705,
+      "baseline_metrics": {
+        "per_dataset": {
+          "BigToM": {
+            "n": 1140,
+            "content": 0.6728070175438596,
+            "strict": 0.6728070175438596,
+            "format": 1.0
+          },
+          "Hi-ToM": {
+            "n": 1140,
+            "content": 0.45087719298245615,
+            "strict": 0.45087719298245615,
+            "format": 1.0
+          },
+          "MMToM-QA": {
+            "n": 570,
+            "content": 0.3929824561403509,
+            "strict": 0.3929824561403509,
+            "format": 1.0
+          },
+          "MuMA-ToM": {
+            "n": 855,
+            "content": 0.3532163742690059,
+            "strict": 0.3532163742690059,
+            "format": 1.0
+          }
+        },
+        "macro": {
+          "content": 0.4674707602339181,
+          "strict": 0.4674707602339181,
+          "format": 1.0
+        },
+        "n": 3705
+      },
+      "pareto_metrics": {
+        "per_dataset": {
+          "BigToM": {
+            "n": 1140,
+            "content": 0.6605263157894737,
+            "strict": 0.6605263157894737,
+            "format": 1.0
+          },
+          "Hi-ToM": {
+            "n": 1140,
+            "content": 0.38596491228070173,
+            "strict": 0.38596491228070173,
+            "format": 1.0
+          },
+          "MMToM-QA": {
+            "n": 570,
+            "content": 0.3543859649122807,
+            "strict": 0.3543859649122807,
+            "format": 1.0
+          },
+          "MuMA-ToM": {
+            "n": 855,
+            "content": 0.4257309941520468,
+            "strict": 0.4257309941520468,
+            "format": 1.0
+          }
+        },
+        "macro": {
+          "content": 0.45665204678362575,
+          "strict": 0.45665204678362575,
+          "format": 1.0
+        },
+        "n": 3705
+      },
+      "current_best_metrics": {
+        "per_dataset": {
+          "BigToM": {
+            "n": 1140,
+            "content": 0.6728070175438596,
+            "strict": 0.6728070175438596,
+            "format": 1.0
+          },
+          "Hi-ToM": {
+            "n": 1140,
+            "content": 0.4149122807017544,
+            "strict": 0.4149122807017544,
+            "format": 1.0
+          },
+          "MMToM-QA": {
+            "n": 570,
+            "content": 0.38070175438596493,
+            "strict": 0.38070175438596493,
+            "format": 1.0
+          },
+          "MuMA-ToM": {
+            "n": 855,
+            "content": 0.4046783625730994,
+            "strict": 0.4046783625730994,
+            "format": 1.0
+          }
+        },
+        "macro": {
+          "content": 0.4682748538011696,
+          "strict": 0.4682748538011696,
+          "format": 1.0
+        },
+        "n": 3705
+      },
+      "baseline_macro": {
+        "content": 0.4674707602339181,
+        "strict": 0.4674707602339181,
+        "format": 1.0
+      },
+      "pareto_macro": {
+        "content": 0.45665204678362575,
+        "strict": 0.45665204678362575,
+        "format": 1.0
+      },
+      "current_best_macro": {
+        "content": 0.4682748538011696,
+        "strict": 0.4682748538011696,
+        "format": 1.0
+      },
+      "baseline_to_pareto": {
+        "content": {
+          "still_correct": 1466,
+          "rescued": 293,
+          "harmed": 341,
+          "both_wrong": 1605,
+          "net_correct": -48
+        },
+        "strict": {
+          "still_correct": 1466,
+          "rescued": 293,
+          "harmed": 341,
+          "both_wrong": 1605,
+          "net_correct": -48
+        }
+      },
+      "baseline_to_current_best": {
+        "content": {
+          "still_correct": 1510,
+          "rescued": 293,
+          "harmed": 297,
+          "both_wrong": 1605,
+          "net_correct": -4
+        },
+        "strict": {
+          "still_correct": 1510,
+          "rescued": 293,
+          "harmed": 297,
+          "both_wrong": 1605,
+          "net_correct": -4
+        }
+      },
+      "pareto_to_current_best": {
+        "content": {
+          "still_correct": 1492,
+          "rescued": 311,
+          "harmed": 267,
+          "both_wrong": 1635,
+          "net_correct": 44
+        },
+        "strict": {
+          "still_correct": 1492,
+          "rescued": 311,
+          "harmed": 267,
+          "both_wrong": 1635,
+          "net_correct": 44
+        }
+      },
+      "cluster_intervals": {
+        "current_best_minus_pareto_content": {
+          "metric": "content",
+          "difference_pp": 1.1622807017543861,
+          "cluster_bootstrap_95_percent": [
+            -0.4191107901199941,
+            2.77974520663141
+          ],
+          "repetitions": 20000,
+          "cluster": "source.group_id within dataset; four-dataset macro; pointwise, not multiplicity-adjusted"
+        },
+        "current_best_minus_baseline_content": {
+          "metric": "content",
+          "difference_pp": 0.08040935672514633,
+          "cluster_bootstrap_95_percent": [
+            -1.4884435474102988,
+            1.619115955215774
+          ],
+          "repetitions": 20000,
+          "cluster": "source.group_id within dataset; four-dataset macro; pointwise, not multiplicity-adjusted"
+        }
+      },
+      "pareto_300_checkpoint": {
+        "status": "available",
+        "selection_rule": "max full-validation Content among candidates whose 48-response validation completed by metric-call 300; ties earlier",
+        "candidate_idx": 1,
+        "metric_calls_at_full_validation_completion": 102,
+        "validation_content": 0.4583333333333333,
+        "eligible_candidates": [
+          {
+            "candidate_idx": 0,
+            "metric_calls_at_full_validation_completion": 48,
+            "validation_content": 0.4375
+          },
+          {
+            "candidate_idx": 1,
+            "metric_calls_at_full_validation_completion": 102,
+            "validation_content": 0.4583333333333333
+          },
+          {
+            "candidate_idx": 2,
+            "metric_calls_at_full_validation_completion": 162,
+            "validation_content": 0.4375
+          },
+          {
+            "candidate_idx": 3,
+            "metric_calls_at_full_validation_completion": 216,
+            "validation_content": 0.4583333333333333
+          },
+          {
+            "candidate_idx": 4,
+            "metric_calls_at_full_validation_completion": 288,
+            "validation_content": 0.4375
+          }
+        ]
+      },
+      "current_best_300_checkpoint": {
+        "status": "available",
+        "selection_rule": "max full-validation Content among candidates whose 48-response validation completed by metric-call 300; ties earlier",
+        "candidate_idx": 2,
+        "metric_calls_at_full_validation_completion": 174,
+        "validation_content": 0.5625,
+        "eligible_candidates": [
+          {
+            "candidate_idx": 0,
+            "metric_calls_at_full_validation_completion": 48,
+            "validation_content": 0.4375
+          },
+          {
+            "candidate_idx": 1,
+            "metric_calls_at_full_validation_completion": 120,
+            "validation_content": 0.5208333333333334
+          },
+          {
+            "candidate_idx": 2,
+            "metric_calls_at_full_validation_completion": 174,
+            "validation_content": 0.5625
+          },
+          {
+            "candidate_idx": 3,
+            "metric_calls_at_full_validation_completion": 246,
+            "validation_content": 0.5416666666666666
+          },
+          {
+            "candidate_idx": 4,
+            "metric_calls_at_full_validation_completion": 300,
+            "validation_content": 0.5
+          }
+        ]
+      },
+      "pareto_search_usage": {
+        "status": "completed",
+        "student_search_calls": 540,
+        "metric_calls": 540,
+        "student": {
+          "requests": 540,
+          "prompt_tokens": 538345,
+          "completion_tokens": 38117,
+          "total_tokens": 576462,
+          "reasoning_tokens": 0,
+          "max_tokens_per_request": 4096,
+          "output_limit_hits": 5
+        },
+        "teacher": {
+          "requests": 16,
+          "prompt_tokens": 35242,
+          "completion_tokens": 74707,
+          "total_tokens": 109949,
+          "reasoning_tokens": 61711,
+          "max_tokens_per_request": 32768,
+          "output_limit_hits": 0
+        }
+      },
+      "current_best_search_usage": {
+        "status": "completed",
+        "student_search_calls": 402,
+        "metric_calls": 402,
+        "student": {
+          "requests": 402,
+          "prompt_tokens": 413906,
+          "completion_tokens": 19277,
+          "total_tokens": 433183,
+          "reasoning_tokens": 0,
+          "max_tokens_per_request": 4096,
+          "output_limit_hits": 2
+        },
+        "teacher": {
+          "requests": 18,
+          "prompt_tokens": 38732,
+          "completion_tokens": 78951,
+          "total_tokens": 117683,
+          "reasoning_tokens": 64891,
+          "max_tokens_per_request": 32768,
+          "output_limit_hits": 0
+        }
+      }
+    },
+    {
+      "seed": 261202,
+      "n": 3705,
+      "baseline_metrics": {
+        "per_dataset": {
+          "BigToM": {
+            "n": 1140,
+            "content": 0.6728070175438596,
+            "strict": 0.6728070175438596,
+            "format": 1.0
+          },
+          "Hi-ToM": {
+            "n": 1140,
+            "content": 0.45087719298245615,
+            "strict": 0.45087719298245615,
+            "format": 1.0
+          },
+          "MMToM-QA": {
+            "n": 570,
+            "content": 0.3929824561403509,
+            "strict": 0.3929824561403509,
+            "format": 1.0
+          },
+          "MuMA-ToM": {
+            "n": 855,
+            "content": 0.3532163742690059,
+            "strict": 0.3532163742690059,
+            "format": 1.0
+          }
+        },
+        "macro": {
+          "content": 0.4674707602339181,
+          "strict": 0.4674707602339181,
+          "format": 1.0
+        },
+        "n": 3705
+      },
+      "pareto_metrics": {
+        "per_dataset": {
+          "BigToM": {
+            "n": 1140,
+            "content": 0.6833333333333333,
+            "strict": 0.6833333333333333,
+            "format": 1.0
+          },
+          "Hi-ToM": {
+            "n": 1140,
+            "content": 0.43859649122807015,
+            "strict": 0.43859649122807015,
+            "format": 1.0
+          },
+          "MMToM-QA": {
+            "n": 570,
+            "content": 0.3719298245614035,
+            "strict": 0.3719298245614035,
+            "format": 1.0
+          },
+          "MuMA-ToM": {
+            "n": 855,
+            "content": 0.43742690058479533,
+            "strict": 0.43742690058479533,
+            "format": 1.0
+          }
+        },
+        "macro": {
+          "content": 0.4828216374269006,
+          "strict": 0.4828216374269006,
+          "format": 1.0
+        },
+        "n": 3705
+      },
+      "current_best_metrics": {
+        "per_dataset": {
+          "BigToM": {
+            "n": 1140,
+            "content": 0.65,
+            "strict": 0.65,
+            "format": 1.0
+          },
+          "Hi-ToM": {
+            "n": 1140,
+            "content": 0.38421052631578945,
+            "strict": 0.38421052631578945,
+            "format": 1.0
+          },
+          "MMToM-QA": {
+            "n": 570,
+            "content": 0.387719298245614,
+            "strict": 0.387719298245614,
+            "format": 1.0
+          },
+          "MuMA-ToM": {
+            "n": 855,
+            "content": 0.43157894736842106,
+            "strict": 0.43157894736842106,
+            "format": 1.0
+          }
+        },
+        "macro": {
+          "content": 0.46337719298245617,
+          "strict": 0.46337719298245617,
+          "format": 1.0
+        },
+        "n": 3705
+      },
+      "baseline_macro": {
+        "content": 0.4674707602339181,
+        "strict": 0.4674707602339181,
+        "format": 1.0
+      },
+      "pareto_macro": {
+        "content": 0.4828216374269006,
+        "strict": 0.4828216374269006,
+        "format": 1.0
+      },
+      "current_best_macro": {
+        "content": 0.46337719298245617,
+        "strict": 0.46337719298245617,
+        "format": 1.0
+      },
+      "baseline_to_pareto": {
+        "content": {
+          "still_correct": 1569,
+          "rescued": 296,
+          "harmed": 238,
+          "both_wrong": 1602,
+          "net_correct": 58
+        },
+        "strict": {
+          "still_correct": 1569,
+          "rescued": 296,
+          "harmed": 238,
+          "both_wrong": 1602,
+          "net_correct": 58
+        }
+      },
+      "baseline_to_current_best": {
+        "content": {
+          "still_correct": 1401,
+          "rescued": 368,
+          "harmed": 406,
+          "both_wrong": 1530,
+          "net_correct": -38
+        },
+        "strict": {
+          "still_correct": 1401,
+          "rescued": 368,
+          "harmed": 406,
+          "both_wrong": 1530,
+          "net_correct": -38
+        }
+      },
+      "pareto_to_current_best": {
+        "content": {
+          "still_correct": 1541,
+          "rescued": 228,
+          "harmed": 324,
+          "both_wrong": 1612,
+          "net_correct": -96
+        },
+        "strict": {
+          "still_correct": 1541,
+          "rescued": 228,
+          "harmed": 324,
+          "both_wrong": 1612,
+          "net_correct": -96
+        }
+      },
+      "cluster_intervals": {
+        "current_best_minus_pareto_content": {
+          "metric": "content",
+          "difference_pp": -1.9444444444444444,
+          "cluster_bootstrap_95_percent": [
+            -3.3212103660915004,
+            -0.5238320367840076
+          ],
+          "repetitions": 20000,
+          "cluster": "source.group_id within dataset; four-dataset macro; pointwise, not multiplicity-adjusted"
+        },
+        "current_best_minus_baseline_content": {
+          "metric": "content",
+          "difference_pp": -0.4093567251461989,
+          "cluster_bootstrap_95_percent": [
+            -2.084554203122515,
+            1.2456225700104566
+          ],
+          "repetitions": 20000,
+          "cluster": "source.group_id within dataset; four-dataset macro; pointwise, not multiplicity-adjusted"
+        }
+      },
+      "pareto_300_checkpoint": {
+        "status": "available",
+        "selection_rule": "max full-validation Content among candidates whose 48-response validation completed by metric-call 300; ties earlier",
+        "candidate_idx": 2,
+        "metric_calls_at_full_validation_completion": 186,
+        "validation_content": 0.4583333333333333,
+        "eligible_candidates": [
+          {
+            "candidate_idx": 0,
+            "metric_calls_at_full_validation_completion": 48,
+            "validation_content": 0.4375
+          },
+          {
+            "candidate_idx": 1,
+            "metric_calls_at_full_validation_completion": 102,
+            "validation_content": 0.4166666666666667
+          },
+          {
+            "candidate_idx": 2,
+            "metric_calls_at_full_validation_completion": 186,
+            "validation_content": 0.4583333333333333
+          },
+          {
+            "candidate_idx": 3,
+            "metric_calls_at_full_validation_completion": 246,
+            "validation_content": 0.4166666666666667
+          }
+        ]
+      },
+      "current_best_300_checkpoint": {
+        "status": "available",
+        "selection_rule": "max full-validation Content among candidates whose 48-response validation completed by metric-call 300; ties earlier",
+        "candidate_idx": 1,
+        "metric_calls_at_full_validation_completion": 117,
+        "validation_content": 0.5208333333333334,
+        "eligible_candidates": [
+          {
+            "candidate_idx": 0,
+            "metric_calls_at_full_validation_completion": 48,
+            "validation_content": 0.4375
+          },
+          {
+            "candidate_idx": 1,
+            "metric_calls_at_full_validation_completion": 117,
+            "validation_content": 0.5208333333333334
+          },
+          {
+            "candidate_idx": 2,
+            "metric_calls_at_full_validation_completion": 171,
+            "validation_content": 0.4583333333333333
+          },
+          {
+            "candidate_idx": 3,
+            "metric_calls_at_full_validation_completion": 231,
+            "validation_content": 0.5
+          },
+          {
+            "candidate_idx": 4,
+            "metric_calls_at_full_validation_completion": 291,
+            "validation_content": 0.4791666666666667
+          }
+        ]
+      },
+      "pareto_search_usage": {
+        "status": "completed",
+        "student_search_calls": 456,
+        "metric_calls": 456,
+        "student": {
+          "requests": 456,
+          "prompt_tokens": 394482,
+          "completion_tokens": 6371,
+          "total_tokens": 400853,
+          "reasoning_tokens": 0,
+          "max_tokens_per_request": 4096,
+          "output_limit_hits": 1
+        },
+        "teacher": {
+          "requests": 20,
+          "prompt_tokens": 34804,
+          "completion_tokens": 84726,
+          "total_tokens": 119530,
+          "reasoning_tokens": 72366,
+          "max_tokens_per_request": 32768,
+          "output_limit_hits": 0
+        }
+      },
+      "current_best_search_usage": {
+        "status": "completed",
+        "student_search_calls": 498,
+        "metric_calls": 498,
+        "student": {
+          "requests": 498,
+          "prompt_tokens": 652761,
+          "completion_tokens": 6385,
+          "total_tokens": 659146,
+          "reasoning_tokens": 0,
+          "max_tokens_per_request": 4096,
+          "output_limit_hits": 0
+        },
+        "teacher": {
+          "requests": 18,
+          "prompt_tokens": 39207,
+          "completion_tokens": 100321,
+          "total_tokens": 139528,
+          "reasoning_tokens": 81728,
+          "max_tokens_per_request": 32768,
+          "output_limit_hits": 0
+        }
+      }
+    },
+    {
+      "seed": 261203,
+      "n": 3705,
+      "baseline_metrics": {
+        "per_dataset": {
+          "BigToM": {
+            "n": 1140,
+            "content": 0.6728070175438596,
+            "strict": 0.6728070175438596,
+            "format": 1.0
+          },
+          "Hi-ToM": {
+            "n": 1140,
+            "content": 0.45087719298245615,
+            "strict": 0.45087719298245615,
+            "format": 1.0
+          },
+          "MMToM-QA": {
+            "n": 570,
+            "content": 0.3929824561403509,
+            "strict": 0.3929824561403509,
+            "format": 1.0
+          },
+          "MuMA-ToM": {
+            "n": 855,
+            "content": 0.3532163742690059,
+            "strict": 0.3532163742690059,
+            "format": 1.0
+          }
+        },
+        "macro": {
+          "content": 0.4674707602339181,
+          "strict": 0.4674707602339181,
+          "format": 1.0
+        },
+        "n": 3705
+      },
+      "pareto_metrics": {
+        "per_dataset": {
+          "BigToM": {
+            "n": 1140,
+            "content": 0.6570175438596492,
+            "strict": 0.6570175438596492,
+            "format": 1.0
+          },
+          "Hi-ToM": {
+            "n": 1140,
+            "content": 0.41754385964912283,
+            "strict": 0.41754385964912283,
+            "format": 1.0
+          },
+          "MMToM-QA": {
+            "n": 570,
+            "content": 0.43333333333333335,
+            "strict": 0.43333333333333335,
+            "format": 1.0
+          },
+          "MuMA-ToM": {
+            "n": 855,
+            "content": 0.4280701754385965,
+            "strict": 0.4280701754385965,
+            "format": 1.0
+          }
+        },
+        "macro": {
+          "content": 0.48399122807017547,
+          "strict": 0.48399122807017547,
+          "format": 1.0
+        },
+        "n": 3705
+      },
+      "current_best_metrics": {
+        "per_dataset": {
+          "BigToM": {
+            "n": 1140,
+            "content": 0.7052631578947368,
+            "strict": 0.7052631578947368,
+            "format": 1.0
+          },
+          "Hi-ToM": {
+            "n": 1140,
+            "content": 0.37456140350877193,
+            "strict": 0.37456140350877193,
+            "format": 0.9973684210526316
+          },
+          "MMToM-QA": {
+            "n": 570,
+            "content": 0.3894736842105263,
+            "strict": 0.3894736842105263,
+            "format": 1.0
+          },
+          "MuMA-ToM": {
+            "n": 855,
+            "content": 0.4304093567251462,
+            "strict": 0.4304093567251462,
+            "format": 1.0
+          }
+        },
+        "macro": {
+          "content": 0.4749269005847953,
+          "strict": 0.4749269005847953,
+          "format": 0.9993421052631579
+        },
+        "n": 3705
+      },
+      "baseline_macro": {
+        "content": 0.4674707602339181,
+        "strict": 0.4674707602339181,
+        "format": 1.0
+      },
+      "pareto_macro": {
+        "content": 0.48399122807017547,
+        "strict": 0.48399122807017547,
+        "format": 1.0
+      },
+      "current_best_macro": {
+        "content": 0.4749269005847953,
+        "strict": 0.4749269005847953,
+        "format": 0.9993421052631579
+      },
+      "baseline_to_pareto": {
+        "content": {
+          "still_correct": 1529,
+          "rescued": 309,
+          "harmed": 278,
+          "both_wrong": 1589,
+          "net_correct": 31
+        },
+        "strict": {
+          "still_correct": 1529,
+          "rescued": 309,
+          "harmed": 278,
+          "both_wrong": 1589,
+          "net_correct": 31
+        }
+      },
+      "baseline_to_current_best": {
+        "content": {
+          "still_correct": 1494,
+          "rescued": 327,
+          "harmed": 313,
+          "both_wrong": 1571,
+          "net_correct": 14
+        },
+        "strict": {
+          "still_correct": 1494,
+          "rescued": 327,
+          "harmed": 313,
+          "both_wrong": 1571,
+          "net_correct": 14
+        }
+      },
+      "pareto_to_current_best": {
+        "content": {
+          "still_correct": 1590,
+          "rescued": 231,
+          "harmed": 248,
+          "both_wrong": 1636,
+          "net_correct": -17
+        },
+        "strict": {
+          "still_correct": 1590,
+          "rescued": 231,
+          "harmed": 248,
+          "both_wrong": 1636,
+          "net_correct": -17
+        }
+      },
+      "cluster_intervals": {
+        "current_best_minus_pareto_content": {
+          "metric": "content",
+          "difference_pp": -0.9064327485380117,
+          "cluster_bootstrap_95_percent": [
+            -2.258249231382702,
+            0.4321787247501578
+          ],
+          "repetitions": 20000,
+          "cluster": "source.group_id within dataset; four-dataset macro; pointwise, not multiplicity-adjusted"
+        },
+        "current_best_minus_baseline_content": {
+          "metric": "content",
+          "difference_pp": 0.7456140350877194,
+          "cluster_bootstrap_95_percent": [
+            -0.743779506296315,
+            2.2244326989752166
+          ],
+          "repetitions": 20000,
+          "cluster": "source.group_id within dataset; four-dataset macro; pointwise, not multiplicity-adjusted"
+        }
+      },
+      "pareto_300_checkpoint": {
+        "status": "available",
+        "selection_rule": "max full-validation Content among candidates whose 48-response validation completed by metric-call 300; ties earlier",
+        "candidate_idx": 1,
+        "metric_calls_at_full_validation_completion": 108,
+        "validation_content": 0.5208333333333334,
+        "eligible_candidates": [
+          {
+            "candidate_idx": 0,
+            "metric_calls_at_full_validation_completion": 48,
+            "validation_content": 0.4375
+          },
+          {
+            "candidate_idx": 1,
+            "metric_calls_at_full_validation_completion": 108,
+            "validation_content": 0.5208333333333334
+          },
+          {
+            "candidate_idx": 2,
+            "metric_calls_at_full_validation_completion": 225,
+            "validation_content": 0.3958333333333333
+          },
+          {
+            "candidate_idx": 3,
+            "metric_calls_at_full_validation_completion": 285,
+            "validation_content": 0.5208333333333334
+          }
+        ]
+      },
+      "current_best_300_checkpoint": {
+        "status": "available",
+        "selection_rule": "max full-validation Content among candidates whose 48-response validation completed by metric-call 300; ties earlier",
+        "candidate_idx": 3,
+        "metric_calls_at_full_validation_completion": 231,
+        "validation_content": 0.5208333333333334,
+        "eligible_candidates": [
+          {
+            "candidate_idx": 0,
+            "metric_calls_at_full_validation_completion": 48,
+            "validation_content": 0.4375
+          },
+          {
+            "candidate_idx": 1,
+            "metric_calls_at_full_validation_completion": 114,
+            "validation_content": 0.4583333333333333
+          },
+          {
+            "candidate_idx": 2,
+            "metric_calls_at_full_validation_completion": 171,
+            "validation_content": 0.4375
+          },
+          {
+            "candidate_idx": 3,
+            "metric_calls_at_full_validation_completion": 231,
+            "validation_content": 0.5208333333333334
+          },
+          {
+            "candidate_idx": 4,
+            "metric_calls_at_full_validation_completion": 288,
+            "validation_content": 0.5
+          }
+        ]
+      },
+      "pareto_search_usage": {
+        "status": "completed",
+        "student_search_calls": 354,
+        "metric_calls": 354,
+        "student": {
+          "requests": 354,
+          "prompt_tokens": 303543,
+          "completion_tokens": 22171,
+          "total_tokens": 325714,
+          "reasoning_tokens": 0,
+          "max_tokens_per_request": 4096,
+          "output_limit_hits": 2
+        },
+        "teacher": {
+          "requests": 18,
+          "prompt_tokens": 28860,
+          "completion_tokens": 83211,
+          "total_tokens": 112071,
+          "reasoning_tokens": 70392,
+          "max_tokens_per_request": 32768,
+          "output_limit_hits": 0
+        }
+      },
+      "current_best_search_usage": {
+        "status": "completed",
+        "student_search_calls": 447,
+        "metric_calls": 447,
+        "student": {
+          "requests": 447,
+          "prompt_tokens": 429077,
+          "completion_tokens": 2235,
+          "total_tokens": 431312,
+          "reasoning_tokens": 0,
+          "max_tokens_per_request": 4096,
+          "output_limit_hits": 0
+        },
+        "teacher": {
+          "requests": 17,
+          "prompt_tokens": 32697,
+          "completion_tokens": 77083,
+          "total_tokens": 109780,
+          "reasoning_tokens": 64210,
+          "max_tokens_per_request": 32768,
+          "output_limit_hits": 0
+        }
+      }
+    }
+  ]
+}
